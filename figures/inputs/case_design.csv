@@ -1,0 +1,4 @@
+material,law,twinning,parameters,orientations,calibration_paths,heldout_paths,stress_components,texture_components,PTR_components,stress_scale_MPa,pilot_per_task,additional_histories
+FCC,voce,none,3,64,tension_x shear_xy,plane_strain,42,0,0,3.2,16,12
+BCC,dislocation_density,none,6,128,tension_x shear_xy,plane_strain,42,0,0,8.0,28,24
+HCP,voce,PTR,12,64,tension_x compression_x tension_z shear_xy,compression_z,84,36,12,3.2,52,48

@@ -1,0 +1,63 @@
+<multiLayer>
+__NAME__	1	1	2026/11/17 18:00
+geometry	0	0	542	__WINDOW_H__	
+WindowLabel	__NAME__	2
+Margins	0	0	0	0
+Spacing	0	0
+LayerCanvasSize	450	__CANVAS_H__
+Alignement	0	0
+<AlignPolicy>0</AlignPolicy>
+<CommonAxes>0</CommonAxes>
+<graph>
+ggeometry	0	0	540	__GRAPH_H__
+<PageGeometry>0	0	1	1</PageGeometry>
+PlotTitle		#000000	4228
+<Antialiasing>1</Antialiasing>
+<Autoscaling>0</Autoscaling>
+<ScaleFonts>0</ScaleFonts>
+<GridOnTop>0</GridOnTop>
+<MissingDataGap>1</MissingDataGap>
+Background	#ffffff	255
+Margin	4
+Border	0	#000000
+grid	0	0	0	0	#000000	0	0.5	#000000	2	0.4	#000000	0	0.5	#000000	2	0.4	0	0	2	0	0
+EnabledAxes	1	1	1	1	
+AxesTitles	__X__	__Y__			
+AxesTitleColors	#000000	#000000	#000000	#000000	
+AxesTitleAlignment	5124	5124	5124	5124
+AxesTitleDistance	5	5	5	5
+InvertedTitle	0	0	0	0
+TitleFont	__FONT__	16	75	0	0	0
+ScaleFont0	__FONT__	15	50	0	0	0
+ScaleFont1	__FONT__	15	50	0	0	0
+ScaleFont2	__FONT__	15	50	0	0	0
+ScaleFont3	__FONT__	15	50	0	0	0
+AxisFont0	__FONT__	16	50	0	0	0
+AxisFont1	__FONT__	16	50	0	0	0
+AxisFont2	__FONT__	16	50	0	0	0
+AxisFont3	__FONT__	16	50	0	0	0
+AxesColors	#242b32	#242b32	#242b32	#242b32
+AxesNumberColors	#000000	#000000	#000000	#000000
+AxesBaseline	0	0	0	0	
+CanvasBackground	#ffffff	255
+scale	0	0	305	60	6	0	0	0
+scale	1	0	305	60	6	0	0	0
+scale	2	-45	1200	300	6	0	0	0
+scale	3	-45	1200	300	6	0	0	0
+LabelsFormat	1	0	1	0	1	0	1	0
+AxisType	0	0	0	0	
+MajorTicks	1	0	1	0
+MinorTicks	1	0	1	0
+TicksLength	3	6
+DrawAxesBackbone	1	1	1	1	1
+AxesLineWidth	1
+LabelsRotation	0	0	0	0
+LabelsPrefix				
+LabelsSuffix				
+TickLabelsSpace	3	3	3	3
+ShowTicksPolicy	0	0	0	0
+EnabledTickLabels	1	0	1	0
+</graph>
+<LinkXAxes>0</LinkXAxes>
+<ScaleLayers>0</ScaleLayers>
+</multiLayer>

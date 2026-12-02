@@ -1,0 +1,68 @@
+{
+  "noise_seed": 20261116,
+  "native_calls": 0,
+  "rows": 6144,
+  "positive_weight_rows": 3579,
+  "effective_reference_size": 711.5183403580209,
+  "selection_rule": "Sort positive-weight rows by descending native log target, breaking ties by source row. Retain the shortest prefix reaching 95% of posterior weight. Test all unordered pairs for maximum pointwise stress difference at most 1 MPa on each calibration path, then maximise the absolute final Tx forest-density gap, breaking ties by ascending lexicographic source row.",
+  "retained_rows": 2369,
+  "retained_weight_fraction": 0.9500118943234364,
+  "stress_limit_MPa": 1.0,
+  "eligible_pairs": 3928,
+  "selected_zero_based_rows": [
+    735,
+    2369
+  ],
+  "selected_normalized_weights": [
+    0.0012332528724242767,
+    0.0006813907777140139
+  ],
+  "selected_native_log_targets": [
+    -7.490395235327195,
+    -7.4154714203389
+  ],
+  "selected_unit_coordinates": [
+    [
+      0.5913549628865568,
+      0.2602487618402273,
+      0.1628756907143289,
+      0.28600953421136727,
+      0.29402312671762376,
+      0.9180797922446553
+    ],
+    [
+      0.5474604583187315,
+      0.10060198742600165,
+      0.5941715816401524,
+      0.5477520944948231,
+      0.8721418036771431,
+      0.14102522787675992
+    ]
+  ],
+  "strains_per_path": 21,
+  "terminal_strain": 0.15,
+  "maximum_stress_gap_MPa": {
+    "tension_x": 0.8937092889540565,
+    "shear_xy": 0.8721324948196809
+  },
+  "root_mean_square_stress_gap_MPa": {
+    "tension_x": 0.44158787183345805,
+    "shear_xy": 0.5788395470993077
+  },
+  "final_Tx_forest_and_debris_per_m2": [
+    [
+      9497368457228.863,
+      7445111439872.384
+    ],
+    [
+      17991125975821.246,
+      1916760188447.9282
+    ]
+  ],
+  "inputs_sha256": {
+    "reference_20261116/reference_population.npz": "0a86529eab6b2d611752e605fca887b51d70db5a12b7d8bf6c5ea13079efa97e",
+    "prediction_20261116/native_reference_tension_x_mechanism_density.npz": "4de23671ec01ba8b80ca812aab155d126eee1f6067a783c390d8125a7de2c0c8",
+    "prediction_20261116/native_reference_shear_xy_mechanism_density.npz": "50178717a3bad52997dcc162f12221ac79331ce87016e2ee2463a425ab83910d"
+  },
+  "csv_sha256": "384b1b07683a470cb25c300a568735fb606f343db9ee9b0b4d1c22c7aa04e63f"
+}

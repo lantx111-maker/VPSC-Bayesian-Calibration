@@ -1,0 +1,744 @@
+QtiPlot 0.9.8 project file
+<scripting-lang>	muParser
+<windows>	29
+<table>
+Fig07aT1	5	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	conditional20261116[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	conditional 20261116
+WindowLabel	conditional 20261116	2
+<data>
+0	-0.23199999999999998	0.12073698324513572
+1	-0.191	0.42403338893391612
+2	-0.14999999999999999	0.17082276001572747
+3	-0.109	0.23776078808892326
+4	-0.067999999999999991	0.10411596545794351
+</data>
+</table>
+<table>
+Fig07aT2	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	Medianconditional20261116[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	Median conditional 20261116
+WindowLabel	Median conditional 20261116	2
+<data>
+0	-0.27000000000000002	0.17082276001572747
+1	-0.029999999999999999	0.17082276001572747
+</data>
+</table>
+<table>
+Fig07aT3	5	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	conditional20261117[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	conditional 20261117
+WindowLabel	conditional 20261117	2
+<data>
+0	0.067999999999999991	0.7184960700223888
+1	0.10899999999999999	0.70431275474280342
+2	0.14999999999999999	0.43695879422336015
+3	0.191	1.0806295516850124
+4	0.23199999999999998	0.36617273434066405
+</data>
+</table>
+<table>
+Fig07aT4	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	Medianconditional20261117[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	Median conditional 20261117
+WindowLabel	Median conditional 20261117	2
+<data>
+0	0.029999999999999999	0.70431275474280342
+1	0.27000000000000002	0.70431275474280342
+</data>
+</table>
+<table>
+Fig07aT5	5	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	density20261116[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	density 20261116
+WindowLabel	density 20261116	2
+<data>
+0	0.76800000000000002	0.21874409802677847
+1	0.80899999999999994	0.37823327094319936
+2	0.84999999999999998	0.16775517314602822
+3	0.89100000000000001	0.26798663513497256
+4	0.93199999999999994	0.15669861775599223
+</data>
+</table>
+<table>
+Fig07aT6	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	Mediandensity20261116[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	Median density 20261116
+WindowLabel	Median density 20261116	2
+<data>
+0	0.72999999999999998	0.21874409802677847
+1	0.96999999999999997	0.21874409802677847
+</data>
+</table>
+<table>
+Fig07aT7	5	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	density20261117[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	density 20261117
+WindowLabel	density 20261117	2
+<data>
+0	1.0679999999999998	0.5617144192169683
+1	1.109	0.40017723594404303
+2	1.1499999999999999	0.2986651536108732
+3	1.1909999999999998	1.0903101794583692
+4	1.232	0.35705091586804311
+</data>
+</table>
+<table>
+Fig07aT8	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	Mediandensity20261117[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	Median density 20261117
+WindowLabel	Median density 20261117	2
+<data>
+0	1.0299999999999998	0.40017723594404303
+1	1.27	0.40017723594404303
+</data>
+</table>
+<table>
+Fig07aT9	5	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	joint20261116[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	joint 20261116
+WindowLabel	joint 20261116	2
+<data>
+0	1.768	0.24936813579335174
+1	1.8090000000000002	0.45662390186548923
+2	1.8500000000000001	0.19723125871662045
+3	1.891	0.10702909222744868
+4	1.9320000000000002	0.24756320203302493
+</data>
+</table>
+<table>
+Fig07aT10	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	Medianjoint20261116[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	Median joint 20261116
+WindowLabel	Median joint 20261116	2
+<data>
+0	1.73	0.24756320203302493
+1	1.9700000000000002	0.24756320203302493
+</data>
+</table>
+<table>
+Fig07aT11	5	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	joint20261117[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	joint 20261117
+WindowLabel	joint 20261117	2
+<data>
+0	2.0680000000000001	0.42993798837826169
+1	2.109	1.0070008557214372
+2	2.1499999999999999	0.50760727950344831
+3	2.1909999999999998	0.76398348189014498
+4	2.2319999999999998	0.51801495697638522
+</data>
+</table>
+<table>
+Fig07aT12	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	Medianjoint20261117[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	Median joint 20261117
+WindowLabel	Median joint 20261117	2
+<data>
+0	2.0299999999999998	0.51801495697638522
+1	2.27	0.51801495697638522
+</data>
+</table>
+<table>
+Fig07aT13	5	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	spacefilling20261116[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	space_filling 20261116
+WindowLabel	space_filling 20261116	2
+<data>
+0	2.7680000000000002	0.19654749867458088
+1	2.8090000000000002	0.27642731164194523
+2	2.8500000000000001	0.30506134049518763
+3	2.891	0.33109113875878715
+4	2.9319999999999999	0.17944348409927033
+</data>
+</table>
+<table>
+Fig07aT14	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	Medianspacefilling20261116[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	Median space_filling 20261116
+WindowLabel	Median space_filling 20261116	2
+<data>
+0	2.73	0.27642731164194523
+1	2.9700000000000002	0.27642731164194523
+</data>
+</table>
+<table>
+Fig07aT15	5	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	spacefilling20261117[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	space_filling 20261117
+WindowLabel	space_filling 20261117	2
+<data>
+0	3.0680000000000001	0.72164542693253264
+1	3.109	0.39021214832631002
+2	3.1499999999999999	0.53721771900683668
+3	3.1909999999999998	0.42848487726241469
+4	3.2319999999999998	0.44723037664006582
+</data>
+</table>
+<table>
+Fig07aT16	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	Medianspacefilling20261117[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	Median space_filling 20261117
+WindowLabel	Median space_filling 20261117	2
+<data>
+0	3.0299999999999998	0.44723037664006582
+1	3.27	0.44723037664006582
+</data>
+</table>
+<table>
+Fig07bT1	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	Nominal95coverage[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	Nominal 95% coverage
+WindowLabel	Nominal 95% coverage	2
+<data>
+0	-0.5	95
+1	3.5	95
+</data>
+</table>
+<table>
+Fig07bT2	4	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	Coverage20261116[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	Coverage 20261116
+WindowLabel	Coverage 20261116	2
+<data>
+0	-0.14999999999999999	99.069940476200003
+1	0.84999999999999998	99.534970238100001
+2	1.8500000000000001	100
+3	2.8500000000000001	99.600074404799997
+</data>
+</table>
+<table>
+Fig07bT3	4	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	Coverage20261117[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	Coverage 20261117
+WindowLabel	Coverage 20261117	2
+<data>
+0	0.14999999999999999	99.934895833300004
+1	1.1499999999999999	99.711681547599994
+2	2.1499999999999999	99.767485119
+3	3.1499999999999999	99.981398809500007
+</data>
+</table>
+<table>
+Fig07cT1	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	Nominal95coverage[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	Nominal 95% coverage
+WindowLabel	Nominal 95% coverage	2
+<data>
+0	-0.5	95
+1	3.5	95
+</data>
+</table>
+<table>
+Fig07cT2	4	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	Coverage20261116[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	Coverage 20261116
+WindowLabel	Coverage 20261116	2
+<data>
+0	-0.14999999999999999	70.399305555599994
+1	0.84999999999999998	89.2578125
+2	1.8500000000000001	75.260416666699996
+3	2.8500000000000001	88.628472222200003
+</data>
+</table>
+<table>
+Fig07cT3	4	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	Coverage20261117[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	Coverage 20261117
+WindowLabel	Coverage 20261117	2
+<data>
+0	0.14999999999999999	37.044270833299997
+1	1.1499999999999999	91.688368055599994
+2	2.1499999999999999	76.736111111100001
+3	3.1499999999999999	80.6640625
+</data>
+</table>
+<table>
+Fig07dT1	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	Nominal95coverage[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	Nominal 95% coverage
+WindowLabel	Nominal 95% coverage	2
+<data>
+0	-0.5	95
+1	3.5	95
+</data>
+</table>
+<table>
+Fig07dT2	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	Coverage20261116[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	Coverage 20261116
+WindowLabel	Coverage 20261116	2
+<data>
+0	0.84999999999999998	87.955729166699996
+1	1.8500000000000001	93.229166666699996
+</data>
+</table>
+<table>
+Fig07dT3	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	Coverage20261117[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	Coverage 20261117
+WindowLabel	Coverage 20261117	2
+<data>
+0	1.1499999999999999	90.234375
+1	2.1499999999999999	90.625
+</data>
+</table>
+<multiLayer>
+Fig07a	1	1	2026/11/17 18:00
+geometry	0	0	542	541	
+WindowLabel	Fig07a	2
+Margins	0	0	0	0
+Spacing	0	0
+LayerCanvasSize	450	405
+Alignement	0	0
+<AlignPolicy>0</AlignPolicy>
+<CommonAxes>0</CommonAxes>
+<graph>
+ggeometry	0	0	540	498
+<PageGeometry>0	0	1	1</PageGeometry>
+PlotTitle	Mechanism discrepancy	#000000	4228
+<Antialiasing>1</Antialiasing>
+<Autoscaling>0</Autoscaling>
+<ScaleFonts>0</ScaleFonts>
+<GridOnTop>0</GridOnTop>
+<MissingDataGap>1</MissingDataGap>
+Background	#ffffff	255
+Margin	4
+Border	0	#000000
+grid	0	0	0	0	#000000	0	0.5	#000000	2	0.4	#000000	0	0.5	#000000	2	0.4	0	0	2	0	0
+EnabledAxes	1	1	1	1	
+AxesTitles		Discrepancy <i>D</i><sub>mech</sub>			
+AxesTitleColors	#000000	#000000	#000000	#000000	
+AxesTitleAlignment	5124	5124	5124	5124
+AxesTitleDistance	5	5	5	5
+InvertedTitle	0	0	0	0
+TitleFont	Times New Roman	16	75	0	0	0
+ScaleFont0	Times New Roman	15	50	0	0	0
+ScaleFont1	Times New Roman	15	50	0	0	0
+ScaleFont2	Times New Roman	15	50	0	0	0
+ScaleFont3	Times New Roman	15	50	0	0	0
+AxisFont0	Times New Roman	16	50	0	0	0
+AxisFont1	Times New Roman	16	50	0	0	0
+AxisFont2	Times New Roman	16	50	0	0	0
+AxisFont3	Times New Roman	16	50	0	0	0
+AxesColors	#242b32	#242b32	#242b32	#242b32
+AxesNumberColors	#000000	#000000	#000000	#000000
+AxesBaseline	0	0	0	0	
+CanvasBackground	#ffffff	255
+curve	Fig07aT1_X	Fig07aT1_conditional20261116	1	0	#0057F5	0	1.75	4	1	#0057F5	#0057F5	0	#0057F5	14	0.85	2	0	0	4	1
+curve	Fig07aT2_X	Fig07aT2_Medianconditional20261116	0	1	#162535	0	1.2	4	0	#162535	#162535	0	#162535	14	0.85	2	0	0	1	1
+curve	Fig07aT3_X	Fig07aT3_conditional20261117	1	0	#ED410A	0	1.75	4	2	#ED410A	#ffffff	0	#ED410A	14	0.85	2	0	0	4	1
+curve	Fig07aT4_X	Fig07aT4_Medianconditional20261117	0	1	#162535	0	1.2	4	0	#162535	#162535	0	#162535	14	0.85	2	0	0	1	1
+curve	Fig07aT5_X	Fig07aT5_density20261116	1	0	#0057F5	0	1.75	4	1	#0057F5	#0057F5	0	#0057F5	14	0.85	2	0	0	4	1
+curve	Fig07aT6_X	Fig07aT6_Mediandensity20261116	0	1	#162535	0	1.2	4	0	#162535	#162535	0	#162535	14	0.85	2	0	0	1	1
+curve	Fig07aT7_X	Fig07aT7_density20261117	1	0	#ED410A	0	1.75	4	2	#ED410A	#ffffff	0	#ED410A	14	0.85	2	0	0	4	1
+curve	Fig07aT8_X	Fig07aT8_Mediandensity20261117	0	1	#162535	0	1.2	4	0	#162535	#162535	0	#162535	14	0.85	2	0	0	1	1
+curve	Fig07aT9_X	Fig07aT9_joint20261116	1	0	#0057F5	0	1.75	4	1	#0057F5	#0057F5	0	#0057F5	14	0.85	2	0	0	4	1
+curve	Fig07aT10_X	Fig07aT10_Medianjoint20261116	0	1	#162535	0	1.2	4	0	#162535	#162535	0	#162535	14	0.85	2	0	0	1	1
+curve	Fig07aT11_X	Fig07aT11_joint20261117	1	0	#ED410A	0	1.75	4	2	#ED410A	#ffffff	0	#ED410A	14	0.85	2	0	0	4	1
+curve	Fig07aT12_X	Fig07aT12_Medianjoint20261117	0	1	#162535	0	1.2	4	0	#162535	#162535	0	#162535	14	0.85	2	0	0	1	1
+curve	Fig07aT13_X	Fig07aT13_spacefilling20261116	1	0	#0057F5	0	1.75	4	1	#0057F5	#0057F5	0	#0057F5	14	0.85	2	0	0	4	1
+curve	Fig07aT14_X	Fig07aT14_Medianspacefilling20261116	0	1	#162535	0	1.2	4	0	#162535	#162535	0	#162535	14	0.85	2	0	0	1	1
+curve	Fig07aT15_X	Fig07aT15_spacefilling20261117	1	0	#ED410A	0	1.75	4	2	#ED410A	#ffffff	0	#ED410A	14	0.85	2	0	0	4	1
+curve	Fig07aT16_X	Fig07aT16_Medianspacefilling20261117	0	1	#162535	0	1.2	4	0	#162535	#162535	0	#162535	14	0.85	2	0	0	1	1
+scale	0	0.0	1.17	0.25	5	1	0	0
+scale	1	0.0	1.17	0.25	5	1	0	0
+scale	2	-0.5	3.5	1.0	4	1	0	0
+scale	3	-0.5	3.5	1.0	4	1	0	0
+LabelsFormat	0	4	0	4	0	4	0	4
+AxisType	0	0	0	0	
+MajorTicks	1	0	1	0
+MinorTicks	1	0	1	0
+TicksLength	3	6
+DrawAxesBackbone	1	1	1	1	1
+AxesLineWidth	1
+LabelsRotation	0	0	0	0
+LabelsPrefix				
+LabelsSuffix				
+TickLabelsSpace	3	3	3	3
+ShowTicksPolicy	0	0	0	0
+EnabledTickLabels	1	0	1	0
+</graph>
+<LinkXAxes>0</LinkXAxes>
+<ScaleLayers>0</ScaleLayers>
+</multiLayer>
+
+<multiLayer>
+Fig07b	1	1	2026/11/17 18:00
+geometry	0	0	542	541	
+WindowLabel	Fig07b	2
+Margins	0	0	0	0
+Spacing	0	0
+LayerCanvasSize	450	405
+Alignement	0	0
+<AlignPolicy>0</AlignPolicy>
+<CommonAxes>0</CommonAxes>
+<graph>
+ggeometry	0	0	540	498
+<PageGeometry>0	0	1	1</PageGeometry>
+PlotTitle	Stress coverage	#000000	4228
+<Antialiasing>1</Antialiasing>
+<Autoscaling>0</Autoscaling>
+<ScaleFonts>0</ScaleFonts>
+<GridOnTop>0</GridOnTop>
+<MissingDataGap>1</MissingDataGap>
+Background	#ffffff	255
+Margin	4
+Border	0	#000000
+grid	0	0	0	0	#000000	0	0.5	#000000	2	0.4	#000000	0	0.5	#000000	2	0.4	0	0	2	0	0
+EnabledAxes	1	1	1	1	
+AxesTitles		Latent GP coverage (%)			
+AxesTitleColors	#000000	#000000	#000000	#000000	
+AxesTitleAlignment	5124	5124	5124	5124
+AxesTitleDistance	5	5	5	5
+InvertedTitle	0	0	0	0
+TitleFont	Times New Roman	16	75	0	0	0
+ScaleFont0	Times New Roman	15	50	0	0	0
+ScaleFont1	Times New Roman	15	50	0	0	0
+ScaleFont2	Times New Roman	15	50	0	0	0
+ScaleFont3	Times New Roman	15	50	0	0	0
+AxisFont0	Times New Roman	16	50	0	0	0
+AxisFont1	Times New Roman	16	50	0	0	0
+AxisFont2	Times New Roman	16	50	0	0	0
+AxisFont3	Times New Roman	16	50	0	0	0
+AxesColors	#242b32	#242b32	#242b32	#242b32
+AxesNumberColors	#000000	#000000	#000000	#000000
+AxesBaseline	0	0	0	0	
+CanvasBackground	#ffffff	255
+curve	Fig07bT1_X	Fig07bT1_Nominal95coverage	0	1	#344452	1	0.95	4	0	#344452	#344452	0	#344452	14	0.85	2	0	0	1	1
+curve	Fig07bT2_X	Fig07bT2_Coverage20261116	1	0	#0057F5	0	1.75	5	1	#0057F5	#0057F5	0	#0057F5	14	1.0	2	0	0	3	1
+curve	Fig07bT3_X	Fig07bT3_Coverage20261117	1	0	#ED410A	0	1.75	5	2	#ED410A	#ffffff	0	#ED410A	14	1.0	2	0	0	3	1
+scale	0	93.8	100.8	2.0	4	1	0	0
+scale	1	93.8	100.8	2.0	4	1	0	0
+scale	2	-0.5	3.5	1.0	4	1	0	0
+scale	3	-0.5	3.5	1.0	4	1	0	0
+LabelsFormat	0	4	0	4	0	4	0	4
+AxisType	0	0	0	0	
+MajorTicks	1	0	1	0
+MinorTicks	1	0	1	0
+TicksLength	3	6
+DrawAxesBackbone	1	1	1	1	1
+AxesLineWidth	1
+LabelsRotation	0	0	0	0
+LabelsPrefix				
+LabelsSuffix				
+TickLabelsSpace	3	3	3	3
+ShowTicksPolicy	0	0	0	0
+EnabledTickLabels	1	0	1	0
+</graph>
+<LinkXAxes>0</LinkXAxes>
+<ScaleLayers>0</ScaleLayers>
+</multiLayer>
+
+<multiLayer>
+Fig07c	1	1	2026/11/17 18:00
+geometry	0	0	542	541	
+WindowLabel	Fig07c	2
+Margins	0	0	0	0
+Spacing	0	0
+LayerCanvasSize	450	405
+Alignement	0	0
+<AlignPolicy>0</AlignPolicy>
+<CommonAxes>0</CommonAxes>
+<graph>
+ggeometry	0	0	540	498
+<PageGeometry>0	0	1	1</PageGeometry>
+PlotTitle	Texture-moment coverage	#000000	4228
+<Antialiasing>1</Antialiasing>
+<Autoscaling>0</Autoscaling>
+<ScaleFonts>0</ScaleFonts>
+<GridOnTop>0</GridOnTop>
+<MissingDataGap>1</MissingDataGap>
+Background	#ffffff	255
+Margin	4
+Border	0	#000000
+grid	0	0	0	0	#000000	0	0.5	#000000	2	0.4	#000000	0	0.5	#000000	2	0.4	0	0	2	0	0
+EnabledAxes	1	1	1	1	
+AxesTitles		Latent GP coverage (%)			
+AxesTitleColors	#000000	#000000	#000000	#000000	
+AxesTitleAlignment	5124	5124	5124	5124
+AxesTitleDistance	5	5	5	5
+InvertedTitle	0	0	0	0
+TitleFont	Times New Roman	16	75	0	0	0
+ScaleFont0	Times New Roman	15	50	0	0	0
+ScaleFont1	Times New Roman	15	50	0	0	0
+ScaleFont2	Times New Roman	15	50	0	0	0
+ScaleFont3	Times New Roman	15	50	0	0	0
+AxisFont0	Times New Roman	16	50	0	0	0
+AxisFont1	Times New Roman	16	50	0	0	0
+AxisFont2	Times New Roman	16	50	0	0	0
+AxisFont3	Times New Roman	16	50	0	0	0
+AxesColors	#242b32	#242b32	#242b32	#242b32
+AxesNumberColors	#000000	#000000	#000000	#000000
+AxesBaseline	0	0	0	0	
+CanvasBackground	#ffffff	255
+curve	Fig07cT1_X	Fig07cT1_Nominal95coverage	0	1	#344452	1	0.95	4	0	#344452	#344452	0	#344452	14	0.85	2	0	0	1	1
+curve	Fig07cT2_X	Fig07cT2_Coverage20261116	1	0	#0057F5	0	1.75	5	1	#0057F5	#0057F5	0	#0057F5	14	1.0	2	0	0	3	1
+curve	Fig07cT3_X	Fig07cT3_Coverage20261117	1	0	#ED410A	0	1.75	5	2	#ED410A	#ffffff	0	#ED410A	14	1.0	2	0	0	3	1
+scale	0	30.0	105.0	20.0	4	1	0	0
+scale	1	30.0	105.0	20.0	4	1	0	0
+scale	2	-0.5	3.5	1.0	4	1	0	0
+scale	3	-0.5	3.5	1.0	4	1	0	0
+LabelsFormat	0	4	0	4	0	4	0	4
+AxisType	0	0	0	0	
+MajorTicks	1	0	1	0
+MinorTicks	1	0	1	0
+TicksLength	3	6
+DrawAxesBackbone	1	1	1	1	1
+AxesLineWidth	1
+LabelsRotation	0	0	0	0
+LabelsPrefix				
+LabelsSuffix				
+TickLabelsSpace	3	3	3	3
+ShowTicksPolicy	0	0	0	0
+EnabledTickLabels	1	0	1	0
+</graph>
+<LinkXAxes>0</LinkXAxes>
+<ScaleLayers>0</ScaleLayers>
+</multiLayer>
+
+<multiLayer>
+Fig07d	1	1	2026/11/17 18:00
+geometry	0	0	542	541	
+WindowLabel	Fig07d	2
+Margins	0	0	0	0
+Spacing	0	0
+LayerCanvasSize	450	405
+Alignement	0	0
+<AlignPolicy>0</AlignPolicy>
+<CommonAxes>0</CommonAxes>
+<graph>
+ggeometry	0	0	540	498
+<PageGeometry>0	0	1	1</PageGeometry>
+PlotTitle	Active PTR coverage	#000000	4228
+<Antialiasing>1</Antialiasing>
+<Autoscaling>0</Autoscaling>
+<ScaleFonts>0</ScaleFonts>
+<GridOnTop>0</GridOnTop>
+<MissingDataGap>1</MissingDataGap>
+Background	#ffffff	255
+Margin	4
+Border	0	#000000
+grid	0	0	0	0	#000000	0	0.5	#000000	2	0.4	#000000	0	0.5	#000000	2	0.4	0	0	2	0	0
+EnabledAxes	1	1	1	1	
+AxesTitles		Latent GP coverage (%)			
+AxesTitleColors	#000000	#000000	#000000	#000000	
+AxesTitleAlignment	5124	5124	5124	5124
+AxesTitleDistance	5	5	5	5
+InvertedTitle	0	0	0	0
+TitleFont	Times New Roman	16	75	0	0	0
+ScaleFont0	Times New Roman	15	50	0	0	0
+ScaleFont1	Times New Roman	15	50	0	0	0
+ScaleFont2	Times New Roman	15	50	0	0	0
+ScaleFont3	Times New Roman	15	50	0	0	0
+AxisFont0	Times New Roman	16	50	0	0	0
+AxisFont1	Times New Roman	16	50	0	0	0
+AxisFont2	Times New Roman	16	50	0	0	0
+AxisFont3	Times New Roman	16	50	0	0	0
+AxesColors	#242b32	#242b32	#242b32	#242b32
+AxesNumberColors	#000000	#000000	#000000	#000000
+AxesBaseline	0	0	0	0	
+CanvasBackground	#ffffff	255
+curve	Fig07dT1_X	Fig07dT1_Nominal95coverage	0	1	#344452	1	0.95	4	0	#344452	#344452	0	#344452	14	0.85	2	0	0	1	1
+curve	Fig07dT2_X	Fig07dT2_Coverage20261116	1	0	#0057F5	0	1.75	5	1	#0057F5	#0057F5	0	#0057F5	14	1.0	2	0	0	1	1
+curve	Fig07dT3_X	Fig07dT3_Coverage20261117	1	0	#ED410A	0	1.75	5	2	#ED410A	#ffffff	0	#ED410A	14	1.0	2	0	0	1	1
+scale	0	30.0	105.0	20.0	4	1	0	0
+scale	1	30.0	105.0	20.0	4	1	0	0
+scale	2	-0.5	3.5	1.0	4	1	0	0
+scale	3	-0.5	3.5	1.0	4	1	0	0
+LabelsFormat	0	4	0	4	0	4	0	4
+AxisType	0	0	0	0	
+MajorTicks	1	0	1	0
+MinorTicks	1	0	1	0
+TicksLength	3	6
+DrawAxesBackbone	1	1	1	1	1
+AxesLineWidth	1
+LabelsRotation	0	0	0	0
+LabelsPrefix				
+LabelsSuffix				
+TickLabelsSpace	3	3	3	3
+ShowTicksPolicy	0	0	0	0
+EnabledTickLabels	1	0	1	0
+</graph>
+<LinkXAxes>0</LinkXAxes>
+<ScaleLayers>0</ScaleLayers>
+</multiLayer>
+
+<open>1</open>
+<log>
+</log>

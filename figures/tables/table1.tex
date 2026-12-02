@@ -1,0 +1,16 @@
+\begin{resultdisplay}{table}
+\small
+\caption{Virtual calibration cases and per-strategy history budgets. Tx/Cx and Tz/Cz denote tension/compression along $x_1$ and $x_3$, respectively. Sxy is shear in $x_1x_2$ and PS is plane strain. $s_\sigma$ denotes the stress-error amplitude. The pilot count is histories per task times the number of tasks.}\label{tab:productioncases}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}lYcYp{.205\linewidth}p{.168\linewidth}@{}}
+\toprule
+Case & Constitutive law (free coefficients) & \shortstack{Initial\\orientations} & \shortstack[l]{Calibration\\$\rightarrow$ held out} & Observations ($s_\sigma$) & \shortstack[l]{Pilot / added\\ / total}\\
+\midrule
+FCC & Voce slip (3) & 64 & Tx, Sxy $\rightarrow$ PS & 42 stress (3.2 MPa) & $16\times2$ / 12 / 44\\
+\addlinespace
+BCC & Forest and debris slip (6) & 128 & Tx, Sxy $\rightarrow$ PS & 42 stress (8 MPa) & $28\times2$ / 24 / 80\\
+\addlinespace
+HCP & Voce slip and extension twinning (12) & 64 & Tx, Cx, Tz, Sxy $\rightarrow$ Cz & 84 stress (3.2 MPa), 36 texture, 12 PTR & $52\times4$ / 48 / 256\\
+\bottomrule
+\end{tabularx}
+\end{resultdisplay}

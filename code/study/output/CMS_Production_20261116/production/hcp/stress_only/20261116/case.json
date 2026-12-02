@@ -1,0 +1,440 @@
+{
+  "schema": 1,
+  "material": "hcp",
+  "constitutive_model": "voce",
+  "native_hardening_law": 0,
+  "temperature_K": 298.0,
+  "parameter_names": [
+    "basal_tau0",
+    "basal_tau1",
+    "basal_theta0",
+    "prismatic_tau0",
+    "prismatic_tau1",
+    "prismatic_theta0",
+    "pyramidal_tau0",
+    "pyramidal_tau1",
+    "pyramidal_theta0",
+    "twinning_tau0",
+    "twinning_tau1",
+    "twinning_theta0"
+  ],
+  "truth": [
+    1.0,
+    1.5,
+    8.0,
+    2.5,
+    2.0,
+    10.0,
+    4.0,
+    3.0,
+    12.0,
+    1.8,
+    1.0,
+    6.0
+  ],
+  "lower": [
+    0.75,
+    0.75,
+    4.0,
+    1.875,
+    1.0,
+    5.0,
+    3.0,
+    1.5,
+    6.0,
+    1.35,
+    0.5,
+    3.0
+  ],
+  "upper": [
+    1.25,
+    2.25,
+    12.0,
+    3.125,
+    3.0,
+    15.0,
+    5.0,
+    4.5,
+    18.0,
+    2.25,
+    1.5,
+    9.0
+  ],
+  "slope_pairs": [],
+  "groups": {
+    "basal": [
+      0,
+      1,
+      2
+    ],
+    "prismatic": [
+      3,
+      4,
+      5
+    ],
+    "pyramidal": [
+      6,
+      7,
+      8
+    ],
+    "twinning": [
+      9,
+      10,
+      11
+    ]
+  },
+  "full_parameters": {
+    "basal": [
+      1.0,
+      1.5,
+      8.0,
+      0.5
+    ],
+    "prismatic": [
+      2.5,
+      2.0,
+      10.0,
+      0.8
+    ],
+    "pyramidal": [
+      4.0,
+      3.0,
+      12.0,
+      1.0
+    ],
+    "twinning": [
+      1.8,
+      1.0,
+      6.0,
+      0.3
+    ]
+  },
+  "tau_ref_MPa": 20.0,
+  "gamma0_per_s": 0.001,
+  "macroscopic_rate_per_s": 0.001,
+  "rate_exponent": 20,
+  "interaction": 3,
+  "neff": 10,
+  "iteration_limits": [
+    500,
+    500,
+    50
+  ],
+  "retry_iteration_limits": [
+    2000,
+    1000,
+    50
+  ],
+  "tolerances": [
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001
+  ],
+  "twinning_model": "PTR",
+  "twin_thresholds": [
+    0.81,
+    0.0
+  ],
+  "strain_steps": 30,
+  "strain_end": 0.15,
+  "strain_min": 0.005,
+  "stress_samples": 21,
+  "texture_strains": [
+    0.05,
+    0.1,
+    0.15
+  ],
+  "observation_set": "stress_texture_twin",
+  "stress_noise": 0.16,
+  "texture_noise": 0.05,
+  "twin_noise": 0.05,
+  "texture_weights": [
+    1.0
+  ],
+  "tasks": [
+    {
+      "name": "tension_x",
+      "path": "tension_x",
+      "role": "calibration",
+      "grains": 64,
+      "texture_seed": 20261115,
+      "texture_id": 0,
+      "kappa": 25
+    },
+    {
+      "name": "compression_x",
+      "path": "compression_x",
+      "role": "calibration",
+      "grains": 64,
+      "texture_seed": 20261115,
+      "texture_id": 0,
+      "kappa": 25
+    },
+    {
+      "name": "tension_z",
+      "path": "tension_z",
+      "role": "calibration",
+      "grains": 64,
+      "texture_seed": 20261115,
+      "texture_id": 0,
+      "kappa": 25
+    },
+    {
+      "name": "shear_xy",
+      "path": "shear_xy",
+      "role": "calibration",
+      "grains": 64,
+      "texture_seed": 20261115,
+      "texture_id": 0,
+      "kappa": 25
+    },
+    {
+      "name": "compression_z",
+      "path": "compression_z",
+      "role": "prediction",
+      "grains": 64,
+      "texture_seed": 20261115,
+      "texture_id": 0,
+      "kappa": 25
+    }
+  ],
+  "mechanism_groups": {
+    "basal": [
+      "basal_tau0",
+      "basal_tau1",
+      "basal_theta0",
+      "basal_theta1"
+    ],
+    "prismatic": [
+      "prismatic_tau0",
+      "prismatic_tau1",
+      "prismatic_theta0",
+      "prismatic_theta1"
+    ],
+    "pyramidal": [
+      "pyramidal_tau0",
+      "pyramidal_tau1",
+      "pyramidal_theta0",
+      "pyramidal_theta1"
+    ],
+    "twinning": [
+      "twinning_tau0",
+      "twinning_tau1",
+      "twinning_theta0",
+      "twinning_theta1"
+    ]
+  },
+  "ordering_limits": [
+    {
+      "index": 2,
+      "minimum": 0.5000000000000001
+    },
+    {
+      "index": 5,
+      "minimum": 0.8000000000000002
+    },
+    {
+      "index": 8,
+      "minimum": 1.0000000000000002
+    },
+    {
+      "index": 11,
+      "minimum": 0.30000000000000004
+    }
+  ],
+  "parameter_settings": [
+    {
+      "name": "basal_tau0",
+      "label": "basal_tau0",
+      "unit": "MPa",
+      "display_scale": 20.0,
+      "constitutive_model": "voce",
+      "optimise": true,
+      "value": 1.0,
+      "lower": 0.75,
+      "upper": 1.25,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "basal_tau1",
+      "label": "basal_tau1",
+      "unit": "MPa",
+      "display_scale": 20.0,
+      "constitutive_model": "voce",
+      "optimise": true,
+      "value": 1.5,
+      "lower": 0.75,
+      "upper": 2.25,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "basal_theta0",
+      "label": "basal_theta0",
+      "unit": "MPa",
+      "display_scale": 20.0,
+      "constitutive_model": "voce",
+      "optimise": true,
+      "value": 8.0,
+      "lower": 4.0,
+      "upper": 12.0,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "basal_theta1",
+      "label": "basal_theta1",
+      "unit": "MPa",
+      "display_scale": 20.0,
+      "constitutive_model": "voce",
+      "optimise": false,
+      "value": 0.5,
+      "lower": 0.125,
+      "upper": 1.0,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "prismatic_tau0",
+      "label": "prismatic_tau0",
+      "unit": "MPa",
+      "display_scale": 20.0,
+      "constitutive_model": "voce",
+      "optimise": true,
+      "value": 2.5,
+      "lower": 1.875,
+      "upper": 3.125,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "prismatic_tau1",
+      "label": "prismatic_tau1",
+      "unit": "MPa",
+      "display_scale": 20.0,
+      "constitutive_model": "voce",
+      "optimise": true,
+      "value": 2.0,
+      "lower": 1.0,
+      "upper": 3.0,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "prismatic_theta0",
+      "label": "prismatic_theta0",
+      "unit": "MPa",
+      "display_scale": 20.0,
+      "constitutive_model": "voce",
+      "optimise": true,
+      "value": 10.0,
+      "lower": 5.0,
+      "upper": 15.0,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "prismatic_theta1",
+      "label": "prismatic_theta1",
+      "unit": "MPa",
+      "display_scale": 20.0,
+      "constitutive_model": "voce",
+      "optimise": false,
+      "value": 0.8,
+      "lower": 0.2,
+      "upper": 1.6,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "pyramidal_tau0",
+      "label": "pyramidal_tau0",
+      "unit": "MPa",
+      "display_scale": 20.0,
+      "constitutive_model": "voce",
+      "optimise": true,
+      "value": 4.0,
+      "lower": 3.0,
+      "upper": 5.0,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "pyramidal_tau1",
+      "label": "pyramidal_tau1",
+      "unit": "MPa",
+      "display_scale": 20.0,
+      "constitutive_model": "voce",
+      "optimise": true,
+      "value": 3.0,
+      "lower": 1.5,
+      "upper": 4.5,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "pyramidal_theta0",
+      "label": "pyramidal_theta0",
+      "unit": "MPa",
+      "display_scale": 20.0,
+      "constitutive_model": "voce",
+      "optimise": true,
+      "value": 12.0,
+      "lower": 6.0,
+      "upper": 18.0,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "pyramidal_theta1",
+      "label": "pyramidal_theta1",
+      "unit": "MPa",
+      "display_scale": 20.0,
+      "constitutive_model": "voce",
+      "optimise": false,
+      "value": 1.0,
+      "lower": 0.25,
+      "upper": 2.0,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "twinning_tau0",
+      "label": "twinning_tau0",
+      "unit": "MPa",
+      "display_scale": 20.0,
+      "constitutive_model": "voce",
+      "optimise": true,
+      "value": 1.8,
+      "lower": 1.35,
+      "upper": 2.25,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "twinning_tau1",
+      "label": "twinning_tau1",
+      "unit": "MPa",
+      "display_scale": 20.0,
+      "constitutive_model": "voce",
+      "optimise": true,
+      "value": 1.0,
+      "lower": 0.5,
+      "upper": 1.5,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "twinning_theta0",
+      "label": "twinning_theta0",
+      "unit": "MPa",
+      "display_scale": 20.0,
+      "constitutive_model": "voce",
+      "optimise": true,
+      "value": 6.0,
+      "lower": 3.0,
+      "upper": 9.0,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "twinning_theta1",
+      "label": "twinning_theta1",
+      "unit": "MPa",
+      "display_scale": 20.0,
+      "constitutive_model": "voce",
+      "optimise": false,
+      "value": 0.3,
+      "lower": 0.075,
+      "upper": 0.6,
+      "source": "Prescribed virtual benchmark input"
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "schema": 1,
+  "material": "bcc",
+  "constitutive_model": "dislocation_density",
+  "native_hardening_law": 20,
+  "temperature_K": 298.0,
+  "parameter_names": [
+    "tau0_MPa",
+    "k1_per_m",
+    "rho_initial_per_m2",
+    "chi_debris",
+    "activation_g",
+    "debris0"
+  ],
+  "truth": [
+    60.0,
+    150000000.0,
+    5000000000.0,
+    0.086,
+    0.0038,
+    280.0
+  ],
+  "lower": [
+    40.0,
+    100000000.0,
+    2500000000.0,
+    0.04,
+    0.0025,
+    140.0
+  ],
+  "upper": [
+    80.0,
+    200000000.0,
+    10000000000.0,
+    0.14,
+    0.006,
+    420.0
+  ],
+  "slope_pairs": [],
+  "groups": {
+    "friction": [
+      0
+    ],
+    "forest": [
+      1,
+      2,
+      4
+    ],
+    "debris": [
+      3,
+      5
+    ]
+  },
+  "full_parameters": {
+    "bcc": [
+      60.0,
+      150000000.0,
+      5000000000.0,
+      100000000000.0,
+      0.35,
+      0.086,
+      2.48e-10,
+      0.0038,
+      300.0,
+      10000000.0,
+      0.0,
+      1.0,
+      280.0,
+      0.0,
+      100.0,
+      3e-05,
+      0.0
+    ]
+  },
+  "tau_ref_MPa": 20.0,
+  "gamma0_per_s": 0.001,
+  "macroscopic_rate_per_s": 0.001,
+  "rate_exponent": 20,
+  "interaction": 3,
+  "neff": 10,
+  "iteration_limits": [
+    500,
+    500,
+    50
+  ],
+  "retry_iteration_limits": [
+    2000,
+    1000,
+    50
+  ],
+  "tolerances": [
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001
+  ],
+  "twinning_model": "none",
+  "twin_thresholds": [
+    0.81,
+    0.0
+  ],
+  "strain_steps": 30,
+  "strain_end": 0.15,
+  "strain_min": 0.005,
+  "stress_samples": 21,
+  "texture_strains": [
+    0.05,
+    0.1,
+    0.15
+  ],
+  "observation_set": "stress",
+  "stress_noise": 0.4,
+  "texture_noise": 0.05,
+  "twin_noise": 0.05,
+  "texture_weights": [
+    1.0
+  ],
+  "tasks": [
+    {
+      "name": "tension_x",
+      "path": "tension_x",
+      "role": "calibration",
+      "grains": 128,
+      "texture_seed": 20261115,
+      "texture_id": 0,
+      "kappa": 0
+    },
+    {
+      "name": "shear_xy",
+      "path": "shear_xy",
+      "role": "calibration",
+      "grains": 128,
+      "texture_seed": 20261115,
+      "texture_id": 0,
+      "kappa": 0
+    },
+    {
+      "name": "plane_strain",
+      "path": "plane_strain",
+      "role": "prediction",
+      "grains": 128,
+      "texture_seed": 20261115,
+      "texture_id": 0,
+      "kappa": 0
+    }
+  ],
+  "mechanism_groups": {
+    "friction": [
+      "tau0_MPa",
+      "tau1_MPa",
+      "tau_decay_K",
+      "hp_coeff",
+      "grain_size_m"
+    ],
+    "forest": [
+      "k1_per_m",
+      "rho_initial_per_m2",
+      "activation_g",
+      "chi_forest",
+      "drag_MPa",
+      "edot0_per_s",
+      "burgers_m"
+    ],
+    "debris": [
+      "chi_debris",
+      "debris0",
+      "rho_debris_initial_per_m2",
+      "debris1",
+      "debris_decay_K"
+    ]
+  },
+  "ordering_limits": [],
+  "parameter_settings": [
+    {
+      "name": "tau0_MPa",
+      "label": "Lattice friction tau0",
+      "unit": "MPa",
+      "display_scale": 1.0,
+      "default": 60.0,
+      "lower": 40.0,
+      "upper": 80.0,
+      "strictly_positive": true,
+      "constitutive_model": "dislocation_density",
+      "optimise": true,
+      "value": 60.0,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "k1_per_m",
+      "label": "Forest generation k1",
+      "unit": "m^-1",
+      "display_scale": 1.0,
+      "default": 150000000.0,
+      "lower": 100000000.0,
+      "upper": 200000000.0,
+      "strictly_positive": false,
+      "constitutive_model": "dislocation_density",
+      "optimise": true,
+      "value": 150000000.0,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "rho_initial_per_m2",
+      "label": "Initial density per slip system",
+      "unit": "m^-2",
+      "display_scale": 1.0,
+      "default": 5000000000.0,
+      "lower": 2500000000.0,
+      "upper": 10000000000.0,
+      "strictly_positive": false,
+      "constitutive_model": "dislocation_density",
+      "optimise": true,
+      "value": 5000000000.0,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "rho_debris_initial_per_m2",
+      "label": "Initial debris density",
+      "unit": "m^-2",
+      "display_scale": 1.0,
+      "default": 100000000000.0,
+      "lower": 50000000000.0,
+      "upper": 200000000000.0,
+      "strictly_positive": true,
+      "constitutive_model": "dislocation_density",
+      "optimise": false,
+      "value": 100000000000.0,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "chi_forest",
+      "label": "Forest interaction chi",
+      "unit": "1",
+      "display_scale": 1.0,
+      "default": 0.35,
+      "lower": 0.1,
+      "upper": 0.6,
+      "strictly_positive": false,
+      "constitutive_model": "dislocation_density",
+      "optimise": false,
+      "value": 0.35,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "chi_debris",
+      "label": "Debris interaction chi",
+      "unit": "1",
+      "display_scale": 1.0,
+      "default": 0.086,
+      "lower": 0.04,
+      "upper": 0.14,
+      "strictly_positive": false,
+      "constitutive_model": "dislocation_density",
+      "optimise": true,
+      "value": 0.086,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "burgers_m",
+      "label": "Burgers magnitude",
+      "unit": "m",
+      "display_scale": 1.0,
+      "default": 2.48e-10,
+      "lower": 2e-10,
+      "upper": 3e-10,
+      "strictly_positive": true,
+      "constitutive_model": "dislocation_density",
+      "optimise": false,
+      "value": 2.48e-10,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "activation_g",
+      "label": "Normalized activation energy",
+      "unit": "1",
+      "display_scale": 1.0,
+      "default": 0.0038,
+      "lower": 0.0025,
+      "upper": 0.006,
+      "strictly_positive": true,
+      "constitutive_model": "dislocation_density",
+      "optimise": true,
+      "value": 0.0038,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "drag_MPa",
+      "label": "Recovery drag stress",
+      "unit": "MPa",
+      "display_scale": 1.0,
+      "default": 300.0,
+      "lower": 100.0,
+      "upper": 600.0,
+      "strictly_positive": true,
+      "constitutive_model": "dislocation_density",
+      "optimise": false,
+      "value": 300.0,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "edot0_per_s",
+      "label": "Recovery reference strain rate",
+      "unit": "s^-1",
+      "display_scale": 1.0,
+      "default": 10000000.0,
+      "lower": 1000000.0,
+      "upper": 100000000.0,
+      "strictly_positive": true,
+      "constitutive_model": "dislocation_density",
+      "optimise": false,
+      "value": 10000000.0,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "tau1_MPa",
+      "label": "Thermal friction amplitude",
+      "unit": "MPa",
+      "display_scale": 1.0,
+      "default": 0.0,
+      "lower": 0.0,
+      "upper": 40.0,
+      "strictly_positive": false,
+      "constitutive_model": "dislocation_density",
+      "optimise": false,
+      "value": 0.0,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "tau_decay_K",
+      "label": "Friction decay temperature",
+      "unit": "K",
+      "display_scale": 1.0,
+      "default": 1.0,
+      "lower": 0.1,
+      "upper": 1000.0,
+      "strictly_positive": true,
+      "constitutive_model": "dislocation_density",
+      "optimise": false,
+      "value": 1.0,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "debris0",
+      "label": "Debris generation baseline",
+      "unit": "1",
+      "display_scale": 1.0,
+      "default": 280.0,
+      "lower": 140.0,
+      "upper": 420.0,
+      "strictly_positive": false,
+      "constitutive_model": "dislocation_density",
+      "optimise": true,
+      "value": 280.0,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "debris1",
+      "label": "Debris thermal amplitude",
+      "unit": "1",
+      "display_scale": 1.0,
+      "default": 0.0,
+      "lower": 0.0,
+      "upper": 100.0,
+      "strictly_positive": false,
+      "constitutive_model": "dislocation_density",
+      "optimise": false,
+      "value": 0.0,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "debris_decay_K",
+      "label": "Debris decay temperature",
+      "unit": "K",
+      "display_scale": 1.0,
+      "default": 100.0,
+      "lower": 10.0,
+      "upper": 500.0,
+      "strictly_positive": true,
+      "constitutive_model": "dislocation_density",
+      "optimise": false,
+      "value": 100.0,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "grain_size_m",
+      "label": "Grain size",
+      "unit": "m",
+      "display_scale": 1.0,
+      "default": 3e-05,
+      "lower": 1e-05,
+      "upper": 0.0001,
+      "strictly_positive": true,
+      "constitutive_model": "dislocation_density",
+      "optimise": false,
+      "value": 3e-05,
+      "source": "Prescribed virtual benchmark input"
+    },
+    {
+      "name": "hp_coeff",
+      "label": "Hall-Petch coefficient",
+      "unit": "1",
+      "display_scale": 1.0,
+      "default": 0.0,
+      "lower": 0.0,
+      "upper": 1.0,
+      "strictly_positive": false,
+      "constitutive_model": "dislocation_density",
+      "optimise": false,
+      "value": 0.0,
+      "source": "Prescribed virtual benchmark input"
+    }
+  ]
+}

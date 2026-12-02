@@ -1,0 +1,1372 @@
+{
+  "cases": {
+    "fcc": {
+      "schema": 1,
+      "material": "fcc",
+      "constitutive_model": "voce",
+      "native_hardening_law": 0,
+      "temperature_K": 298.0,
+      "parameter_names": [
+        "tau0",
+        "tau1",
+        "theta0"
+      ],
+      "truth": [
+        1.0,
+        1.5,
+        8.0
+      ],
+      "lower": [
+        0.75,
+        0.75,
+        4.0
+      ],
+      "upper": [
+        1.25,
+        2.25,
+        12.0
+      ],
+      "slope_pairs": [],
+      "groups": {
+        "strength": [
+          0
+        ],
+        "hardening": [
+          1,
+          2
+        ]
+      },
+      "full_parameters": {
+        "fcc": [
+          1.0,
+          1.5,
+          8.0,
+          0.5
+        ]
+      },
+      "tau_ref_MPa": 20.0,
+      "gamma0_per_s": 0.001,
+      "macroscopic_rate_per_s": 0.001,
+      "rate_exponent": 20,
+      "interaction": 3,
+      "neff": 10,
+      "iteration_limits": [
+        500,
+        500,
+        50
+      ],
+      "retry_iteration_limits": [
+        2000,
+        1000,
+        50
+      ],
+      "tolerances": [
+        0.0001,
+        0.0001,
+        0.0001,
+        0.0001
+      ],
+      "twinning_model": "none",
+      "twin_thresholds": [
+        0.81,
+        0.0
+      ],
+      "strain_steps": 30,
+      "strain_end": 0.15,
+      "strain_min": 0.005,
+      "stress_samples": 21,
+      "texture_strains": [
+        0.05,
+        0.1,
+        0.15
+      ],
+      "observation_set": "stress",
+      "stress_noise": 0.16,
+      "texture_noise": 0.05,
+      "twin_noise": 0.05,
+      "texture_weights": [
+        1.0
+      ],
+      "tasks": [
+        {
+          "name": "tension_x",
+          "path": "tension_x",
+          "role": "calibration",
+          "grains": 64,
+          "texture_seed": 20261115,
+          "texture_id": 0,
+          "kappa": 0
+        },
+        {
+          "name": "shear_xy",
+          "path": "shear_xy",
+          "role": "calibration",
+          "grains": 64,
+          "texture_seed": 20261115,
+          "texture_id": 0,
+          "kappa": 0
+        },
+        {
+          "name": "plane_strain",
+          "path": "plane_strain",
+          "role": "prediction",
+          "grains": 64,
+          "texture_seed": 20261115,
+          "texture_id": 0,
+          "kappa": 0
+        }
+      ],
+      "mechanism_groups": {
+        "strength": [
+          "tau0"
+        ],
+        "hardening": [
+          "tau1",
+          "theta0",
+          "theta1"
+        ]
+      },
+      "ordering_limits": [
+        {
+          "index": 2,
+          "minimum": 0.5000000000000001
+        }
+      ],
+      "parameter_settings": [
+        {
+          "name": "tau0",
+          "label": "tau0",
+          "unit": "MPa",
+          "display_scale": 20.0,
+          "constitutive_model": "voce",
+          "optimise": true,
+          "value": 1.0,
+          "lower": 0.75,
+          "upper": 1.25,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "tau1",
+          "label": "tau1",
+          "unit": "MPa",
+          "display_scale": 20.0,
+          "constitutive_model": "voce",
+          "optimise": true,
+          "value": 1.5,
+          "lower": 0.75,
+          "upper": 2.25,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "theta0",
+          "label": "theta0",
+          "unit": "MPa",
+          "display_scale": 20.0,
+          "constitutive_model": "voce",
+          "optimise": true,
+          "value": 8.0,
+          "lower": 4.0,
+          "upper": 12.0,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "theta1",
+          "label": "theta1",
+          "unit": "MPa",
+          "display_scale": 20.0,
+          "constitutive_model": "voce",
+          "optimise": false,
+          "value": 0.5,
+          "lower": 0.05,
+          "upper": 2.0,
+          "source": "Prescribed virtual benchmark input"
+        }
+      ]
+    },
+    "bcc": {
+      "schema": 1,
+      "material": "bcc",
+      "constitutive_model": "dislocation_density",
+      "native_hardening_law": 20,
+      "temperature_K": 298.0,
+      "parameter_names": [
+        "tau0_MPa",
+        "k1_per_m",
+        "rho_initial_per_m2",
+        "chi_debris",
+        "activation_g",
+        "debris0"
+      ],
+      "truth": [
+        60.0,
+        150000000.0,
+        5000000000.0,
+        0.086,
+        0.0038,
+        280.0
+      ],
+      "lower": [
+        40.0,
+        100000000.0,
+        2500000000.0,
+        0.04,
+        0.0025,
+        140.0
+      ],
+      "upper": [
+        80.0,
+        200000000.0,
+        10000000000.0,
+        0.14,
+        0.006,
+        420.0
+      ],
+      "slope_pairs": [],
+      "groups": {
+        "friction": [
+          0
+        ],
+        "forest": [
+          1,
+          2,
+          4
+        ],
+        "debris": [
+          3,
+          5
+        ]
+      },
+      "full_parameters": {
+        "bcc": [
+          60.0,
+          150000000.0,
+          5000000000.0,
+          100000000000.0,
+          0.35,
+          0.086,
+          2.48e-10,
+          0.0038,
+          300.0,
+          10000000.0,
+          0.0,
+          1.0,
+          280.0,
+          0.0,
+          100.0,
+          3e-05,
+          0.0
+        ]
+      },
+      "tau_ref_MPa": 20.0,
+      "gamma0_per_s": 0.001,
+      "macroscopic_rate_per_s": 0.001,
+      "rate_exponent": 20,
+      "interaction": 3,
+      "neff": 10,
+      "iteration_limits": [
+        500,
+        500,
+        50
+      ],
+      "retry_iteration_limits": [
+        2000,
+        1000,
+        50
+      ],
+      "tolerances": [
+        0.0001,
+        0.0001,
+        0.0001,
+        0.0001
+      ],
+      "twinning_model": "none",
+      "twin_thresholds": [
+        0.81,
+        0.0
+      ],
+      "strain_steps": 30,
+      "strain_end": 0.15,
+      "strain_min": 0.005,
+      "stress_samples": 21,
+      "texture_strains": [
+        0.05,
+        0.1,
+        0.15
+      ],
+      "observation_set": "stress",
+      "stress_noise": 0.4,
+      "texture_noise": 0.05,
+      "twin_noise": 0.05,
+      "texture_weights": [
+        1.0
+      ],
+      "tasks": [
+        {
+          "name": "tension_x",
+          "path": "tension_x",
+          "role": "calibration",
+          "grains": 128,
+          "texture_seed": 20261115,
+          "texture_id": 0,
+          "kappa": 0
+        },
+        {
+          "name": "shear_xy",
+          "path": "shear_xy",
+          "role": "calibration",
+          "grains": 128,
+          "texture_seed": 20261115,
+          "texture_id": 0,
+          "kappa": 0
+        },
+        {
+          "name": "plane_strain",
+          "path": "plane_strain",
+          "role": "prediction",
+          "grains": 128,
+          "texture_seed": 20261115,
+          "texture_id": 0,
+          "kappa": 0
+        }
+      ],
+      "mechanism_groups": {
+        "friction": [
+          "tau0_MPa",
+          "tau1_MPa",
+          "tau_decay_K",
+          "hp_coeff",
+          "grain_size_m"
+        ],
+        "forest": [
+          "k1_per_m",
+          "rho_initial_per_m2",
+          "activation_g",
+          "chi_forest",
+          "drag_MPa",
+          "edot0_per_s",
+          "burgers_m"
+        ],
+        "debris": [
+          "chi_debris",
+          "debris0",
+          "rho_debris_initial_per_m2",
+          "debris1",
+          "debris_decay_K"
+        ]
+      },
+      "ordering_limits": [],
+      "parameter_settings": [
+        {
+          "name": "tau0_MPa",
+          "label": "Lattice friction tau0",
+          "unit": "MPa",
+          "display_scale": 1.0,
+          "default": 60.0,
+          "lower": 40.0,
+          "upper": 80.0,
+          "strictly_positive": true,
+          "constitutive_model": "dislocation_density",
+          "optimise": true,
+          "value": 60.0,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "k1_per_m",
+          "label": "Forest generation k1",
+          "unit": "m^-1",
+          "display_scale": 1.0,
+          "default": 150000000.0,
+          "lower": 100000000.0,
+          "upper": 200000000.0,
+          "strictly_positive": false,
+          "constitutive_model": "dislocation_density",
+          "optimise": true,
+          "value": 150000000.0,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "rho_initial_per_m2",
+          "label": "Initial density per slip system",
+          "unit": "m^-2",
+          "display_scale": 1.0,
+          "default": 5000000000.0,
+          "lower": 2500000000.0,
+          "upper": 10000000000.0,
+          "strictly_positive": false,
+          "constitutive_model": "dislocation_density",
+          "optimise": true,
+          "value": 5000000000.0,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "rho_debris_initial_per_m2",
+          "label": "Initial debris density",
+          "unit": "m^-2",
+          "display_scale": 1.0,
+          "default": 100000000000.0,
+          "lower": 50000000000.0,
+          "upper": 200000000000.0,
+          "strictly_positive": true,
+          "constitutive_model": "dislocation_density",
+          "optimise": false,
+          "value": 100000000000.0,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "chi_forest",
+          "label": "Forest interaction chi",
+          "unit": "1",
+          "display_scale": 1.0,
+          "default": 0.35,
+          "lower": 0.1,
+          "upper": 0.6,
+          "strictly_positive": false,
+          "constitutive_model": "dislocation_density",
+          "optimise": false,
+          "value": 0.35,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "chi_debris",
+          "label": "Debris interaction chi",
+          "unit": "1",
+          "display_scale": 1.0,
+          "default": 0.086,
+          "lower": 0.04,
+          "upper": 0.14,
+          "strictly_positive": false,
+          "constitutive_model": "dislocation_density",
+          "optimise": true,
+          "value": 0.086,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "burgers_m",
+          "label": "Burgers magnitude",
+          "unit": "m",
+          "display_scale": 1.0,
+          "default": 2.48e-10,
+          "lower": 2e-10,
+          "upper": 3e-10,
+          "strictly_positive": true,
+          "constitutive_model": "dislocation_density",
+          "optimise": false,
+          "value": 2.48e-10,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "activation_g",
+          "label": "Normalized activation energy",
+          "unit": "1",
+          "display_scale": 1.0,
+          "default": 0.0038,
+          "lower": 0.0025,
+          "upper": 0.006,
+          "strictly_positive": true,
+          "constitutive_model": "dislocation_density",
+          "optimise": true,
+          "value": 0.0038,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "drag_MPa",
+          "label": "Recovery drag stress",
+          "unit": "MPa",
+          "display_scale": 1.0,
+          "default": 300.0,
+          "lower": 100.0,
+          "upper": 600.0,
+          "strictly_positive": true,
+          "constitutive_model": "dislocation_density",
+          "optimise": false,
+          "value": 300.0,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "edot0_per_s",
+          "label": "Recovery reference strain rate",
+          "unit": "s^-1",
+          "display_scale": 1.0,
+          "default": 10000000.0,
+          "lower": 1000000.0,
+          "upper": 100000000.0,
+          "strictly_positive": true,
+          "constitutive_model": "dislocation_density",
+          "optimise": false,
+          "value": 10000000.0,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "tau1_MPa",
+          "label": "Thermal friction amplitude",
+          "unit": "MPa",
+          "display_scale": 1.0,
+          "default": 0.0,
+          "lower": 0.0,
+          "upper": 40.0,
+          "strictly_positive": false,
+          "constitutive_model": "dislocation_density",
+          "optimise": false,
+          "value": 0.0,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "tau_decay_K",
+          "label": "Friction decay temperature",
+          "unit": "K",
+          "display_scale": 1.0,
+          "default": 1.0,
+          "lower": 0.1,
+          "upper": 1000.0,
+          "strictly_positive": true,
+          "constitutive_model": "dislocation_density",
+          "optimise": false,
+          "value": 1.0,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "debris0",
+          "label": "Debris generation baseline",
+          "unit": "1",
+          "display_scale": 1.0,
+          "default": 280.0,
+          "lower": 140.0,
+          "upper": 420.0,
+          "strictly_positive": false,
+          "constitutive_model": "dislocation_density",
+          "optimise": true,
+          "value": 280.0,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "debris1",
+          "label": "Debris thermal amplitude",
+          "unit": "1",
+          "display_scale": 1.0,
+          "default": 0.0,
+          "lower": 0.0,
+          "upper": 100.0,
+          "strictly_positive": false,
+          "constitutive_model": "dislocation_density",
+          "optimise": false,
+          "value": 0.0,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "debris_decay_K",
+          "label": "Debris decay temperature",
+          "unit": "K",
+          "display_scale": 1.0,
+          "default": 100.0,
+          "lower": 10.0,
+          "upper": 500.0,
+          "strictly_positive": true,
+          "constitutive_model": "dislocation_density",
+          "optimise": false,
+          "value": 100.0,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "grain_size_m",
+          "label": "Grain size",
+          "unit": "m",
+          "display_scale": 1.0,
+          "default": 3e-05,
+          "lower": 1e-05,
+          "upper": 0.0001,
+          "strictly_positive": true,
+          "constitutive_model": "dislocation_density",
+          "optimise": false,
+          "value": 3e-05,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "hp_coeff",
+          "label": "Hall-Petch coefficient",
+          "unit": "1",
+          "display_scale": 1.0,
+          "default": 0.0,
+          "lower": 0.0,
+          "upper": 1.0,
+          "strictly_positive": false,
+          "constitutive_model": "dislocation_density",
+          "optimise": false,
+          "value": 0.0,
+          "source": "Prescribed virtual benchmark input"
+        }
+      ]
+    },
+    "hcp": {
+      "schema": 1,
+      "material": "hcp",
+      "constitutive_model": "voce",
+      "native_hardening_law": 0,
+      "temperature_K": 298.0,
+      "parameter_names": [
+        "basal_tau0",
+        "basal_tau1",
+        "basal_theta0",
+        "prismatic_tau0",
+        "prismatic_tau1",
+        "prismatic_theta0",
+        "pyramidal_tau0",
+        "pyramidal_tau1",
+        "pyramidal_theta0",
+        "twinning_tau0",
+        "twinning_tau1",
+        "twinning_theta0"
+      ],
+      "truth": [
+        1.0,
+        1.5,
+        8.0,
+        2.5,
+        2.0,
+        10.0,
+        4.0,
+        3.0,
+        12.0,
+        1.8,
+        1.0,
+        6.0
+      ],
+      "lower": [
+        0.75,
+        0.75,
+        4.0,
+        1.875,
+        1.0,
+        5.0,
+        3.0,
+        1.5,
+        6.0,
+        1.35,
+        0.5,
+        3.0
+      ],
+      "upper": [
+        1.25,
+        2.25,
+        12.0,
+        3.125,
+        3.0,
+        15.0,
+        5.0,
+        4.5,
+        18.0,
+        2.25,
+        1.5,
+        9.0
+      ],
+      "slope_pairs": [],
+      "groups": {
+        "basal": [
+          0,
+          1,
+          2
+        ],
+        "prismatic": [
+          3,
+          4,
+          5
+        ],
+        "pyramidal": [
+          6,
+          7,
+          8
+        ],
+        "twinning": [
+          9,
+          10,
+          11
+        ]
+      },
+      "full_parameters": {
+        "basal": [
+          1.0,
+          1.5,
+          8.0,
+          0.5
+        ],
+        "prismatic": [
+          2.5,
+          2.0,
+          10.0,
+          0.8
+        ],
+        "pyramidal": [
+          4.0,
+          3.0,
+          12.0,
+          1.0
+        ],
+        "twinning": [
+          1.8,
+          1.0,
+          6.0,
+          0.3
+        ]
+      },
+      "tau_ref_MPa": 20.0,
+      "gamma0_per_s": 0.001,
+      "macroscopic_rate_per_s": 0.001,
+      "rate_exponent": 20,
+      "interaction": 3,
+      "neff": 10,
+      "iteration_limits": [
+        500,
+        500,
+        50
+      ],
+      "retry_iteration_limits": [
+        2000,
+        1000,
+        50
+      ],
+      "tolerances": [
+        0.0001,
+        0.0001,
+        0.0001,
+        0.0001
+      ],
+      "twinning_model": "PTR",
+      "twin_thresholds": [
+        0.81,
+        0.0
+      ],
+      "strain_steps": 30,
+      "strain_end": 0.15,
+      "strain_min": 0.005,
+      "stress_samples": 21,
+      "texture_strains": [
+        0.05,
+        0.1,
+        0.15
+      ],
+      "observation_set": "stress_texture_twin",
+      "stress_noise": 0.16,
+      "texture_noise": 0.05,
+      "twin_noise": 0.05,
+      "texture_weights": [
+        1.0
+      ],
+      "tasks": [
+        {
+          "name": "tension_x",
+          "path": "tension_x",
+          "role": "calibration",
+          "grains": 64,
+          "texture_seed": 20261115,
+          "texture_id": 0,
+          "kappa": 25
+        },
+        {
+          "name": "compression_x",
+          "path": "compression_x",
+          "role": "calibration",
+          "grains": 64,
+          "texture_seed": 20261115,
+          "texture_id": 0,
+          "kappa": 25
+        },
+        {
+          "name": "tension_z",
+          "path": "tension_z",
+          "role": "calibration",
+          "grains": 64,
+          "texture_seed": 20261115,
+          "texture_id": 0,
+          "kappa": 25
+        },
+        {
+          "name": "shear_xy",
+          "path": "shear_xy",
+          "role": "calibration",
+          "grains": 64,
+          "texture_seed": 20261115,
+          "texture_id": 0,
+          "kappa": 25
+        },
+        {
+          "name": "compression_z",
+          "path": "compression_z",
+          "role": "prediction",
+          "grains": 64,
+          "texture_seed": 20261115,
+          "texture_id": 0,
+          "kappa": 25
+        }
+      ],
+      "mechanism_groups": {
+        "basal": [
+          "basal_tau0",
+          "basal_tau1",
+          "basal_theta0",
+          "basal_theta1"
+        ],
+        "prismatic": [
+          "prismatic_tau0",
+          "prismatic_tau1",
+          "prismatic_theta0",
+          "prismatic_theta1"
+        ],
+        "pyramidal": [
+          "pyramidal_tau0",
+          "pyramidal_tau1",
+          "pyramidal_theta0",
+          "pyramidal_theta1"
+        ],
+        "twinning": [
+          "twinning_tau0",
+          "twinning_tau1",
+          "twinning_theta0",
+          "twinning_theta1"
+        ]
+      },
+      "ordering_limits": [
+        {
+          "index": 2,
+          "minimum": 0.5000000000000001
+        },
+        {
+          "index": 5,
+          "minimum": 0.8000000000000002
+        },
+        {
+          "index": 8,
+          "minimum": 1.0000000000000002
+        },
+        {
+          "index": 11,
+          "minimum": 0.30000000000000004
+        }
+      ],
+      "parameter_settings": [
+        {
+          "name": "basal_tau0",
+          "label": "basal_tau0",
+          "unit": "MPa",
+          "display_scale": 20.0,
+          "constitutive_model": "voce",
+          "optimise": true,
+          "value": 1.0,
+          "lower": 0.75,
+          "upper": 1.25,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "basal_tau1",
+          "label": "basal_tau1",
+          "unit": "MPa",
+          "display_scale": 20.0,
+          "constitutive_model": "voce",
+          "optimise": true,
+          "value": 1.5,
+          "lower": 0.75,
+          "upper": 2.25,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "basal_theta0",
+          "label": "basal_theta0",
+          "unit": "MPa",
+          "display_scale": 20.0,
+          "constitutive_model": "voce",
+          "optimise": true,
+          "value": 8.0,
+          "lower": 4.0,
+          "upper": 12.0,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "basal_theta1",
+          "label": "basal_theta1",
+          "unit": "MPa",
+          "display_scale": 20.0,
+          "constitutive_model": "voce",
+          "optimise": false,
+          "value": 0.5,
+          "lower": 0.125,
+          "upper": 1.0,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "prismatic_tau0",
+          "label": "prismatic_tau0",
+          "unit": "MPa",
+          "display_scale": 20.0,
+          "constitutive_model": "voce",
+          "optimise": true,
+          "value": 2.5,
+          "lower": 1.875,
+          "upper": 3.125,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "prismatic_tau1",
+          "label": "prismatic_tau1",
+          "unit": "MPa",
+          "display_scale": 20.0,
+          "constitutive_model": "voce",
+          "optimise": true,
+          "value": 2.0,
+          "lower": 1.0,
+          "upper": 3.0,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "prismatic_theta0",
+          "label": "prismatic_theta0",
+          "unit": "MPa",
+          "display_scale": 20.0,
+          "constitutive_model": "voce",
+          "optimise": true,
+          "value": 10.0,
+          "lower": 5.0,
+          "upper": 15.0,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "prismatic_theta1",
+          "label": "prismatic_theta1",
+          "unit": "MPa",
+          "display_scale": 20.0,
+          "constitutive_model": "voce",
+          "optimise": false,
+          "value": 0.8,
+          "lower": 0.2,
+          "upper": 1.6,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "pyramidal_tau0",
+          "label": "pyramidal_tau0",
+          "unit": "MPa",
+          "display_scale": 20.0,
+          "constitutive_model": "voce",
+          "optimise": true,
+          "value": 4.0,
+          "lower": 3.0,
+          "upper": 5.0,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "pyramidal_tau1",
+          "label": "pyramidal_tau1",
+          "unit": "MPa",
+          "display_scale": 20.0,
+          "constitutive_model": "voce",
+          "optimise": true,
+          "value": 3.0,
+          "lower": 1.5,
+          "upper": 4.5,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "pyramidal_theta0",
+          "label": "pyramidal_theta0",
+          "unit": "MPa",
+          "display_scale": 20.0,
+          "constitutive_model": "voce",
+          "optimise": true,
+          "value": 12.0,
+          "lower": 6.0,
+          "upper": 18.0,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "pyramidal_theta1",
+          "label": "pyramidal_theta1",
+          "unit": "MPa",
+          "display_scale": 20.0,
+          "constitutive_model": "voce",
+          "optimise": false,
+          "value": 1.0,
+          "lower": 0.25,
+          "upper": 2.0,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "twinning_tau0",
+          "label": "twinning_tau0",
+          "unit": "MPa",
+          "display_scale": 20.0,
+          "constitutive_model": "voce",
+          "optimise": true,
+          "value": 1.8,
+          "lower": 1.35,
+          "upper": 2.25,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "twinning_tau1",
+          "label": "twinning_tau1",
+          "unit": "MPa",
+          "display_scale": 20.0,
+          "constitutive_model": "voce",
+          "optimise": true,
+          "value": 1.0,
+          "lower": 0.5,
+          "upper": 1.5,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "twinning_theta0",
+          "label": "twinning_theta0",
+          "unit": "MPa",
+          "display_scale": 20.0,
+          "constitutive_model": "voce",
+          "optimise": true,
+          "value": 6.0,
+          "lower": 3.0,
+          "upper": 9.0,
+          "source": "Prescribed virtual benchmark input"
+        },
+        {
+          "name": "twinning_theta1",
+          "label": "twinning_theta1",
+          "unit": "MPa",
+          "display_scale": 20.0,
+          "constitutive_model": "voce",
+          "optimise": false,
+          "value": 0.3,
+          "lower": 0.075,
+          "upper": 0.6,
+          "source": "Prescribed virtual benchmark input"
+        }
+      ]
+    }
+  },
+  "records": [
+    {
+      "material": "fcc",
+      "task": {
+        "name": "shear_xy",
+        "path": "shear_xy",
+        "role": "calibration",
+        "grains": 64,
+        "texture_seed": 20261115,
+        "texture_id": 0,
+        "kappa": 0
+      },
+      "parameters": [
+        1.0,
+        1.5,
+        8.0
+      ],
+      "input_sha256": {
+        "crystal.sx": "3ddc513b8807ec3ce8447937cceedca321a377b8d6ae8c322a201e0f1a810c11",
+        "vpsc8.in": "b66546c9bd3398da8b521982f6979943897d65e528366446e4d111f7974c7e9f",
+        "texture.tex": "af5f9db79657cdfc1888e06c77ee2e98b35afc922548c692d02606cc0846d4d3",
+        "process.in": "06dd7fafefd925877578b29751a262d2518cfc18c450533b3678e50cf9801b1b"
+      },
+      "expected_response": "output/CMS_Production_20261116/verification/reference_responses/fcc/shear_xy.npz",
+      "expected_response_sha256": "88e9787d3dbd657856159677024f22398e6cbceca362f674ffb485d1f16f8b7f"
+    },
+    {
+      "material": "fcc",
+      "task": {
+        "name": "tension_x",
+        "path": "tension_x",
+        "role": "calibration",
+        "grains": 64,
+        "texture_seed": 20261115,
+        "texture_id": 0,
+        "kappa": 0
+      },
+      "parameters": [
+        1.0,
+        1.5,
+        8.0
+      ],
+      "input_sha256": {
+        "crystal.sx": "3ddc513b8807ec3ce8447937cceedca321a377b8d6ae8c322a201e0f1a810c11",
+        "vpsc8.in": "b66546c9bd3398da8b521982f6979943897d65e528366446e4d111f7974c7e9f",
+        "texture.tex": "af5f9db79657cdfc1888e06c77ee2e98b35afc922548c692d02606cc0846d4d3",
+        "process.in": "d3592760b7b6b73d9cd007abb400e10ee83b3d8bec0c02f5f3fb2c41365d6bd3"
+      },
+      "expected_response": "output/CMS_Production_20261116/verification/reference_responses/fcc/tension_x.npz",
+      "expected_response_sha256": "0df22d2217393e969ee28c3ef2ccd1d20db9e6eeba4491fbc3c259a240a340af"
+    },
+    {
+      "material": "fcc",
+      "task": {
+        "name": "plane_strain",
+        "path": "plane_strain",
+        "role": "prediction",
+        "grains": 64,
+        "texture_seed": 20261115,
+        "texture_id": 0,
+        "kappa": 0
+      },
+      "parameters": [
+        1.0,
+        1.5,
+        8.0
+      ],
+      "input_sha256": {
+        "crystal.sx": "3ddc513b8807ec3ce8447937cceedca321a377b8d6ae8c322a201e0f1a810c11",
+        "vpsc8.in": "b66546c9bd3398da8b521982f6979943897d65e528366446e4d111f7974c7e9f",
+        "texture.tex": "af5f9db79657cdfc1888e06c77ee2e98b35afc922548c692d02606cc0846d4d3",
+        "process.in": "52142abd58b96da29da06b2ef0b8e1444a1d1e07340d1dd42787666f37ad71d0"
+      },
+      "expected_response": "output/CMS_Production_20261116/verification/reference_responses/fcc/plane_strain.npz",
+      "expected_response_sha256": "f79bed667be27a30406724b0d2c7400b95bd2b2468b5b02ed85456e19e62c5b0"
+    },
+    {
+      "material": "bcc",
+      "task": {
+        "name": "shear_xy",
+        "path": "shear_xy",
+        "role": "calibration",
+        "grains": 128,
+        "texture_seed": 20261115,
+        "texture_id": 0,
+        "kappa": 0
+      },
+      "parameters": [
+        60.0,
+        150000000.0,
+        5000000000.0,
+        0.086,
+        0.0038,
+        280.0
+      ],
+      "input_sha256": {
+        "crystal.sx": "0370141b47ea25b3dc1c611ce2fc031bb5d358038161645d2c1ffe876bb46bf5",
+        "vpsc8.in": "b66546c9bd3398da8b521982f6979943897d65e528366446e4d111f7974c7e9f",
+        "texture.tex": "f82c00e4fd767d0c4ca7c582e0e2a5c211a2c8ad162780dd9bc25a1a481b013c",
+        "process.in": "06dd7fafefd925877578b29751a262d2518cfc18c450533b3678e50cf9801b1b"
+      },
+      "expected_response": "output/CMS_Production_20261116/verification/reference_responses/bcc/shear_xy.npz",
+      "expected_response_sha256": "d61a68a7a2723d5a83fc4c7ded97398b63b416a163b8cd604238d65edc421d4a"
+    },
+    {
+      "material": "bcc",
+      "task": {
+        "name": "plane_strain",
+        "path": "plane_strain",
+        "role": "prediction",
+        "grains": 128,
+        "texture_seed": 20261115,
+        "texture_id": 0,
+        "kappa": 0
+      },
+      "parameters": [
+        60.0,
+        150000000.0,
+        5000000000.0,
+        0.086,
+        0.0038,
+        280.0
+      ],
+      "input_sha256": {
+        "crystal.sx": "0370141b47ea25b3dc1c611ce2fc031bb5d358038161645d2c1ffe876bb46bf5",
+        "vpsc8.in": "b66546c9bd3398da8b521982f6979943897d65e528366446e4d111f7974c7e9f",
+        "texture.tex": "f82c00e4fd767d0c4ca7c582e0e2a5c211a2c8ad162780dd9bc25a1a481b013c",
+        "process.in": "52142abd58b96da29da06b2ef0b8e1444a1d1e07340d1dd42787666f37ad71d0"
+      },
+      "expected_response": "output/CMS_Production_20261116/verification/reference_responses/bcc/plane_strain.npz",
+      "expected_response_sha256": "51528fb36614739188a184a9d7dc64c8dccc669f7d74a70ca9d5e0d8d8f30e2a"
+    },
+    {
+      "material": "bcc",
+      "task": {
+        "name": "tension_x",
+        "path": "tension_x",
+        "role": "calibration",
+        "grains": 128,
+        "texture_seed": 20261115,
+        "texture_id": 0,
+        "kappa": 0
+      },
+      "parameters": [
+        60.0,
+        150000000.0,
+        5000000000.0,
+        0.086,
+        0.0038,
+        280.0
+      ],
+      "input_sha256": {
+        "crystal.sx": "0370141b47ea25b3dc1c611ce2fc031bb5d358038161645d2c1ffe876bb46bf5",
+        "vpsc8.in": "b66546c9bd3398da8b521982f6979943897d65e528366446e4d111f7974c7e9f",
+        "texture.tex": "f82c00e4fd767d0c4ca7c582e0e2a5c211a2c8ad162780dd9bc25a1a481b013c",
+        "process.in": "d3592760b7b6b73d9cd007abb400e10ee83b3d8bec0c02f5f3fb2c41365d6bd3"
+      },
+      "expected_response": "output/CMS_Production_20261116/verification/reference_responses/bcc/tension_x.npz",
+      "expected_response_sha256": "a1886bd165fe7ed21ddbef8c71268f3a2a57081fd827719195bba42d379c53e8"
+    },
+    {
+      "material": "hcp",
+      "task": {
+        "name": "tension_x",
+        "path": "tension_x",
+        "role": "calibration",
+        "grains": 64,
+        "texture_seed": 20261115,
+        "texture_id": 0,
+        "kappa": 25
+      },
+      "parameters": [
+        1.0,
+        1.5,
+        8.0,
+        2.5,
+        2.0,
+        10.0,
+        4.0,
+        3.0,
+        12.0,
+        1.8,
+        1.0,
+        6.0
+      ],
+      "input_sha256": {
+        "crystal.sx": "0c5550ec9ba1eea38767a614c757e0fb19be702936ce8928add4c652d92566f3",
+        "vpsc8.in": "b66546c9bd3398da8b521982f6979943897d65e528366446e4d111f7974c7e9f",
+        "texture.tex": "1f5ab2b7678ab426e8dd827528d9add51fefb3c6c6e473cc8c20e4c01cfcfda5",
+        "process.in": "d3592760b7b6b73d9cd007abb400e10ee83b3d8bec0c02f5f3fb2c41365d6bd3"
+      },
+      "expected_response": "output/CMS_Production_20261116/verification/reference_responses/hcp/tension_x.npz",
+      "expected_response_sha256": "49fe46ad0c342c8540b48b9d3154dd20f9b17604503970b49a0737192c2b30a1"
+    },
+    {
+      "material": "hcp",
+      "task": {
+        "name": "compression_z",
+        "path": "compression_z",
+        "role": "prediction",
+        "grains": 64,
+        "texture_seed": 20261115,
+        "texture_id": 0,
+        "kappa": 25
+      },
+      "parameters": [
+        1.0,
+        1.5,
+        8.0,
+        2.5,
+        2.0,
+        10.0,
+        4.0,
+        3.0,
+        12.0,
+        1.8,
+        1.0,
+        6.0
+      ],
+      "input_sha256": {
+        "crystal.sx": "0c5550ec9ba1eea38767a614c757e0fb19be702936ce8928add4c652d92566f3",
+        "vpsc8.in": "b66546c9bd3398da8b521982f6979943897d65e528366446e4d111f7974c7e9f",
+        "texture.tex": "1f5ab2b7678ab426e8dd827528d9add51fefb3c6c6e473cc8c20e4c01cfcfda5",
+        "process.in": "e35d2c11219b481dfe8ff7b7f7da58436de73294167891191af72c990c55adb1"
+      },
+      "expected_response": "output/CMS_Production_20261116/verification/reference_responses/hcp/compression_z.npz",
+      "expected_response_sha256": "4744015377078595ddd139f6e906ccf317b27afd8c0d86b6c50c6e5f4af80a34"
+    },
+    {
+      "material": "hcp",
+      "task": {
+        "name": "compression_x",
+        "path": "compression_x",
+        "role": "calibration",
+        "grains": 64,
+        "texture_seed": 20261115,
+        "texture_id": 0,
+        "kappa": 25
+      },
+      "parameters": [
+        1.0,
+        1.5,
+        8.0,
+        2.5,
+        2.0,
+        10.0,
+        4.0,
+        3.0,
+        12.0,
+        1.8,
+        1.0,
+        6.0
+      ],
+      "input_sha256": {
+        "crystal.sx": "0c5550ec9ba1eea38767a614c757e0fb19be702936ce8928add4c652d92566f3",
+        "vpsc8.in": "b66546c9bd3398da8b521982f6979943897d65e528366446e4d111f7974c7e9f",
+        "texture.tex": "1f5ab2b7678ab426e8dd827528d9add51fefb3c6c6e473cc8c20e4c01cfcfda5",
+        "process.in": "534da2dac91051c209afea00544fa9682b3e61ad8cf93ab20dda2eca1a6cd805"
+      },
+      "expected_response": "output/CMS_Production_20261116/verification/reference_responses/hcp/compression_x.npz",
+      "expected_response_sha256": "949b48e1c0a00cd4169ac83922074ff717826ad0bdfde05c5909b53c444e9429"
+    },
+    {
+      "material": "hcp",
+      "task": {
+        "name": "shear_xy",
+        "path": "shear_xy",
+        "role": "calibration",
+        "grains": 64,
+        "texture_seed": 20261115,
+        "texture_id": 0,
+        "kappa": 25
+      },
+      "parameters": [
+        1.0,
+        1.5,
+        8.0,
+        2.5,
+        2.0,
+        10.0,
+        4.0,
+        3.0,
+        12.0,
+        1.8,
+        1.0,
+        6.0
+      ],
+      "input_sha256": {
+        "crystal.sx": "0c5550ec9ba1eea38767a614c757e0fb19be702936ce8928add4c652d92566f3",
+        "vpsc8.in": "b66546c9bd3398da8b521982f6979943897d65e528366446e4d111f7974c7e9f",
+        "texture.tex": "1f5ab2b7678ab426e8dd827528d9add51fefb3c6c6e473cc8c20e4c01cfcfda5",
+        "process.in": "06dd7fafefd925877578b29751a262d2518cfc18c450533b3678e50cf9801b1b"
+      },
+      "expected_response": "output/CMS_Production_20261116/verification/reference_responses/hcp/shear_xy.npz",
+      "expected_response_sha256": "92bea69a6698c39fdb10f7ab26382ca99d6f04f8911eb24d9d9ac00e0511df15"
+    },
+    {
+      "material": "hcp",
+      "task": {
+        "name": "tension_z",
+        "path": "tension_z",
+        "role": "calibration",
+        "grains": 64,
+        "texture_seed": 20261115,
+        "texture_id": 0,
+        "kappa": 25
+      },
+      "parameters": [
+        1.0,
+        1.5,
+        8.0,
+        2.5,
+        2.0,
+        10.0,
+        4.0,
+        3.0,
+        12.0,
+        1.8,
+        1.0,
+        6.0
+      ],
+      "input_sha256": {
+        "crystal.sx": "0c5550ec9ba1eea38767a614c757e0fb19be702936ce8928add4c652d92566f3",
+        "vpsc8.in": "b66546c9bd3398da8b521982f6979943897d65e528366446e4d111f7974c7e9f",
+        "texture.tex": "1f5ab2b7678ab426e8dd827528d9add51fefb3c6c6e473cc8c20e4c01cfcfda5",
+        "process.in": "bccad5b7ca556d999df02aaa753b3e5460cc6e25d9c6d34f771cddd999586ce4"
+      },
+      "expected_response": "output/CMS_Production_20261116/verification/reference_responses/hcp/tension_z.npz",
+      "expected_response_sha256": "4938c970286fe2356faff09a092e4b088bd23ca5739b479f4fe10f11d48d94db"
+    }
+  ],
+  "source": "Retained capacity-equality generating histories; separate from statistical case convergence."
+}

@@ -1,0 +1,17 @@
+\begin{table}[!tbp]\centering
+\small
+\caption{Fixed-proposal HCP chain diagnostics and native CPU. DA is delayed acceptance and MH is direct Metropolis--Hastings. Each run uses four chains and 300 warm-up steps per chain. Sampling CPU includes warm-up. The last two cost columns give native CPU per minimum ESS before and after including shared GP and proposal startup. Criteria are unrounded $\widehat R_{\max}$ below 1.01 and minimum bulk or tail ESS of at least 400 across coordinates and mechanism summaries. Ratios are given for runs meeting both criteria.}\label{tab:samplingproduction}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}ccrrrrrrY@{}}
+\toprule
+Noise & Method & \shortstack{Steps per\\chain} & $\widehat R_{\max}$ & ESS$_{\min}$
+ & \shortstack{Native\\CPU (s)} & \shortstack{Sampling\\s/ESS}
+ & \shortstack{Incl.\ startup\\s/ESS} & Criteria\\
+\midrule
+1 & DA & 37800 & 1.00976 & 402.3 & 149544.7 & 372 & 570.8 & Met\\
+1 & MH & 9000 & 1.00957 & 472.1 & 52795.7 & 112 & 281.5 & Met\\
+2 & DA & 109800 & 1.03798 & 76.7 & 383309.8 & --- & --- & Unmet\\
+2 & MH & 75000 & 1.03077 & 107.4 & 428290.6 & --- & --- & Unmet\\
+\bottomrule
+\end{tabularx}
+\end{table}

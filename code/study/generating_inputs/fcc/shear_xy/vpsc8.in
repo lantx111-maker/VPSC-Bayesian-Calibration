@@ -1,0 +1,35 @@
+1
+1
+1.0
+* phase 1
+0 0 25
+1. 1. 1.
+0. 0. 0.
+* texture
+texture.tex
+* crystal
+crystal.sx
+* shape
+dummy
+* diffraction
+0
+dummy
+* convergence
+0.0001 0.0001 0.0001 0.0001
+500 500 50
+0 2 10 2
+* input/output
+0
+0
+0
+1
+* model
+3 10
+1 1 1
+0
+0
+* number of processes
+1
+* constant velocity gradient
+0
+process.in

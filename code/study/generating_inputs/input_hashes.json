@@ -1,0 +1,68 @@
+{
+  "fcc/shear_xy": {
+    "crystal.sx": "3ddc513b8807ec3ce8447937cceedca321a377b8d6ae8c322a201e0f1a810c11",
+    "vpsc8.in": "b66546c9bd3398da8b521982f6979943897d65e528366446e4d111f7974c7e9f",
+    "texture.tex": "af5f9db79657cdfc1888e06c77ee2e98b35afc922548c692d02606cc0846d4d3",
+    "process.in": "06dd7fafefd925877578b29751a262d2518cfc18c450533b3678e50cf9801b1b"
+  },
+  "fcc/tension_x": {
+    "crystal.sx": "3ddc513b8807ec3ce8447937cceedca321a377b8d6ae8c322a201e0f1a810c11",
+    "vpsc8.in": "b66546c9bd3398da8b521982f6979943897d65e528366446e4d111f7974c7e9f",
+    "texture.tex": "af5f9db79657cdfc1888e06c77ee2e98b35afc922548c692d02606cc0846d4d3",
+    "process.in": "d3592760b7b6b73d9cd007abb400e10ee83b3d8bec0c02f5f3fb2c41365d6bd3"
+  },
+  "fcc/plane_strain": {
+    "crystal.sx": "3ddc513b8807ec3ce8447937cceedca321a377b8d6ae8c322a201e0f1a810c11",
+    "vpsc8.in": "b66546c9bd3398da8b521982f6979943897d65e528366446e4d111f7974c7e9f",
+    "texture.tex": "af5f9db79657cdfc1888e06c77ee2e98b35afc922548c692d02606cc0846d4d3",
+    "process.in": "52142abd58b96da29da06b2ef0b8e1444a1d1e07340d1dd42787666f37ad71d0"
+  },
+  "bcc/shear_xy": {
+    "crystal.sx": "0370141b47ea25b3dc1c611ce2fc031bb5d358038161645d2c1ffe876bb46bf5",
+    "vpsc8.in": "b66546c9bd3398da8b521982f6979943897d65e528366446e4d111f7974c7e9f",
+    "texture.tex": "f82c00e4fd767d0c4ca7c582e0e2a5c211a2c8ad162780dd9bc25a1a481b013c",
+    "process.in": "06dd7fafefd925877578b29751a262d2518cfc18c450533b3678e50cf9801b1b"
+  },
+  "bcc/plane_strain": {
+    "crystal.sx": "0370141b47ea25b3dc1c611ce2fc031bb5d358038161645d2c1ffe876bb46bf5",
+    "vpsc8.in": "b66546c9bd3398da8b521982f6979943897d65e528366446e4d111f7974c7e9f",
+    "texture.tex": "f82c00e4fd767d0c4ca7c582e0e2a5c211a2c8ad162780dd9bc25a1a481b013c",
+    "process.in": "52142abd58b96da29da06b2ef0b8e1444a1d1e07340d1dd42787666f37ad71d0"
+  },
+  "bcc/tension_x": {
+    "crystal.sx": "0370141b47ea25b3dc1c611ce2fc031bb5d358038161645d2c1ffe876bb46bf5",
+    "vpsc8.in": "b66546c9bd3398da8b521982f6979943897d65e528366446e4d111f7974c7e9f",
+    "texture.tex": "f82c00e4fd767d0c4ca7c582e0e2a5c211a2c8ad162780dd9bc25a1a481b013c",
+    "process.in": "d3592760b7b6b73d9cd007abb400e10ee83b3d8bec0c02f5f3fb2c41365d6bd3"
+  },
+  "hcp/tension_x": {
+    "crystal.sx": "0c5550ec9ba1eea38767a614c757e0fb19be702936ce8928add4c652d92566f3",
+    "vpsc8.in": "b66546c9bd3398da8b521982f6979943897d65e528366446e4d111f7974c7e9f",
+    "texture.tex": "1f5ab2b7678ab426e8dd827528d9add51fefb3c6c6e473cc8c20e4c01cfcfda5",
+    "process.in": "d3592760b7b6b73d9cd007abb400e10ee83b3d8bec0c02f5f3fb2c41365d6bd3"
+  },
+  "hcp/compression_z": {
+    "crystal.sx": "0c5550ec9ba1eea38767a614c757e0fb19be702936ce8928add4c652d92566f3",
+    "vpsc8.in": "b66546c9bd3398da8b521982f6979943897d65e528366446e4d111f7974c7e9f",
+    "texture.tex": "1f5ab2b7678ab426e8dd827528d9add51fefb3c6c6e473cc8c20e4c01cfcfda5",
+    "process.in": "e35d2c11219b481dfe8ff7b7f7da58436de73294167891191af72c990c55adb1"
+  },
+  "hcp/compression_x": {
+    "crystal.sx": "0c5550ec9ba1eea38767a614c757e0fb19be702936ce8928add4c652d92566f3",
+    "vpsc8.in": "b66546c9bd3398da8b521982f6979943897d65e528366446e4d111f7974c7e9f",
+    "texture.tex": "1f5ab2b7678ab426e8dd827528d9add51fefb3c6c6e473cc8c20e4c01cfcfda5",
+    "process.in": "534da2dac91051c209afea00544fa9682b3e61ad8cf93ab20dda2eca1a6cd805"
+  },
+  "hcp/shear_xy": {
+    "crystal.sx": "0c5550ec9ba1eea38767a614c757e0fb19be702936ce8928add4c652d92566f3",
+    "vpsc8.in": "b66546c9bd3398da8b521982f6979943897d65e528366446e4d111f7974c7e9f",
+    "texture.tex": "1f5ab2b7678ab426e8dd827528d9add51fefb3c6c6e473cc8c20e4c01cfcfda5",
+    "process.in": "06dd7fafefd925877578b29751a262d2518cfc18c450533b3678e50cf9801b1b"
+  },
+  "hcp/tension_z": {
+    "crystal.sx": "0c5550ec9ba1eea38767a614c757e0fb19be702936ce8928add4c652d92566f3",
+    "vpsc8.in": "b66546c9bd3398da8b521982f6979943897d65e528366446e4d111f7974c7e9f",
+    "texture.tex": "1f5ab2b7678ab426e8dd827528d9add51fefb3c6c6e473cc8c20e4c01cfcfda5",
+    "process.in": "bccad5b7ca556d999df02aaa753b3e5460cc6e25d9c6d34f771cddd999586ce4"
+  }
+}

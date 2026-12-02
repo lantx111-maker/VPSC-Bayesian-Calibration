@@ -1,0 +1,1306 @@
+QtiPlot 0.9.8 project file
+<scripting-lang>	muParser
+<windows>	64
+<table>
+Fig05aT1	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	basaltau0stressinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	basal_tau0 stress interval
+WindowLabel	basal_tau0 stress interval	2
+<data>
+0	0.14999999999999999	0.16559481285651714
+1	0.14999999999999999	0.94945554288088163
+</data>
+</table>
+<table>
+Fig05aT2	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	basaltau0stressmean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	basal_tau0 stress mean
+WindowLabel	basal_tau0 stress mean	2
+<data>
+0	0.14999999999999999	0.596542625620474
+</data>
+</table>
+<table>
+Fig05aT3	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	basaltau0nativeinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	basal_tau0 native interval
+WindowLabel	basal_tau0 native interval	2
+<data>
+0	-0.14999999999999999	0.2341804863676927
+1	-0.14999999999999999	0.94963540061732454
+</data>
+</table>
+<table>
+Fig05aT4	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	basaltau0nativemean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	basal_tau0 native mean
+WindowLabel	basal_tau0 native mean	2
+<data>
+0	-0.14999999999999999	0.6468630306566876
+</data>
+</table>
+<table>
+Fig05aT5	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	basaltau0generating[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	basal_tau0 generating
+WindowLabel	basal_tau0 generating	2
+<data>
+0	0	0.5
+</data>
+</table>
+<table>
+Fig05aT6	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	basaltau1stressinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	basal_tau1 stress interval
+WindowLabel	basal_tau1 stress interval	2
+<data>
+0	1.1499999999999999	0.034602810450636547
+1	1.1499999999999999	0.96087607015944365
+</data>
+</table>
+<table>
+Fig05aT7	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	basaltau1stressmean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	basal_tau1 stress mean
+WindowLabel	basal_tau1 stress mean	2
+<data>
+0	1.1499999999999999	0.48132943649249038
+</data>
+</table>
+<table>
+Fig05aT8	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	basaltau1nativeinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	basal_tau1 native interval
+WindowLabel	basal_tau1 native interval	2
+<data>
+0	0.84999999999999998	0.029182903039241797
+1	0.84999999999999998	0.95187318446499347
+</data>
+</table>
+<table>
+Fig05aT9	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	basaltau1nativemean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	basal_tau1 native mean
+WindowLabel	basal_tau1 native mean	2
+<data>
+0	0.84999999999999998	0.46835146920998849
+</data>
+</table>
+<table>
+Fig05aT10	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	basaltau1generating[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	basal_tau1 generating
+WindowLabel	basal_tau1 generating	2
+<data>
+0	1	0.5
+</data>
+</table>
+<table>
+Fig05aT11	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	basaltheta0stressinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	basal_theta0 stress interval
+WindowLabel	basal_theta0 stress interval	2
+<data>
+0	2.1499999999999999	0.021119576221032332
+1	2.1499999999999999	0.95869998796286349
+</data>
+</table>
+<table>
+Fig05aT12	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	basaltheta0stressmean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	basal_theta0 stress mean
+WindowLabel	basal_theta0 stress mean	2
+<data>
+0	2.1499999999999999	0.45887444498487506
+</data>
+</table>
+<table>
+Fig05aT13	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	basaltheta0nativeinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	basal_theta0 native interval
+WindowLabel	basal_theta0 native interval	2
+<data>
+0	1.8500000000000001	0.017409692959521904
+1	1.8500000000000001	0.97463334951272418
+</data>
+</table>
+<table>
+Fig05aT14	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	basaltheta0nativemean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	basal_theta0 native mean
+WindowLabel	basal_theta0 native mean	2
+<data>
+0	1.8500000000000001	0.43291851185591168
+</data>
+</table>
+<table>
+Fig05aT15	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	basaltheta0generating[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	basal_theta0 generating
+WindowLabel	basal_theta0 generating	2
+<data>
+0	2	0.5
+</data>
+</table>
+<table>
+Fig05bT1	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	prismatictau0stressinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	prismatic_tau0 stress interval
+WindowLabel	prismatic_tau0 stress interval	2
+<data>
+0	0.14999999999999999	0.43134852452051686
+1	0.14999999999999999	0.62983314772061338
+</data>
+</table>
+<table>
+Fig05bT2	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	prismatictau0stressmean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	prismatic_tau0 stress mean
+WindowLabel	prismatic_tau0 stress mean	2
+<data>
+0	0.14999999999999999	0.53626515456214152
+</data>
+</table>
+<table>
+Fig05bT3	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	prismatictau0nativeinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	prismatic_tau0 native interval
+WindowLabel	prismatic_tau0 native interval	2
+<data>
+0	-0.14999999999999999	0.42108343507672402
+1	-0.14999999999999999	0.62767300683468219
+</data>
+</table>
+<table>
+Fig05bT4	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	prismatictau0nativemean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	prismatic_tau0 native mean
+WindowLabel	prismatic_tau0 native mean	2
+<data>
+0	-0.14999999999999999	0.52846088533365732
+</data>
+</table>
+<table>
+Fig05bT5	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	prismatictau0generating[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	prismatic_tau0 generating
+WindowLabel	prismatic_tau0 generating	2
+<data>
+0	0	0.5
+</data>
+</table>
+<table>
+Fig05bT6	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	prismatictau1stressinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	prismatic_tau1 stress interval
+WindowLabel	prismatic_tau1 stress interval	2
+<data>
+0	1.1499999999999999	0.40182003637692765
+1	1.1499999999999999	0.97414428351142313
+</data>
+</table>
+<table>
+Fig05bT7	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	prismatictau1stressmean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	prismatic_tau1 stress mean
+WindowLabel	prismatic_tau1 stress mean	2
+<data>
+0	1.1499999999999999	0.6457694664477247
+</data>
+</table>
+<table>
+Fig05bT8	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	prismatictau1nativeinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	prismatic_tau1 native interval
+WindowLabel	prismatic_tau1 native interval	2
+<data>
+0	0.84999999999999998	0.39430083034398111
+1	0.84999999999999998	0.97469050470289054
+</data>
+</table>
+<table>
+Fig05bT9	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	prismatictau1nativemean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	prismatic_tau1 native mean
+WindowLabel	prismatic_tau1 native mean	2
+<data>
+0	0.84999999999999998	0.63470520663809304
+</data>
+</table>
+<table>
+Fig05bT10	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	prismatictau1generating[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	prismatic_tau1 generating
+WindowLabel	prismatic_tau1 generating	2
+<data>
+0	1	0.5
+</data>
+</table>
+<table>
+Fig05bT11	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	prismatictheta0stressinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	prismatic_theta0 stress interval
+WindowLabel	prismatic_theta0 stress interval	2
+<data>
+0	2.1499999999999999	0.20733542906916611
+1	2.1499999999999999	0.68802936620994071
+</data>
+</table>
+<table>
+Fig05bT12	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	prismatictheta0stressmean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	prismatic_theta0 stress mean
+WindowLabel	prismatic_theta0 stress mean	2
+<data>
+0	2.1499999999999999	0.39412090929970761
+</data>
+</table>
+<table>
+Fig05bT13	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	prismatictheta0nativeinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	prismatic_theta0 native interval
+WindowLabel	prismatic_theta0 native interval	2
+<data>
+0	1.8500000000000001	0.21284413233638402
+1	1.8500000000000001	0.68813546747129839
+</data>
+</table>
+<table>
+Fig05bT14	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	prismatictheta0nativemean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	prismatic_theta0 native mean
+WindowLabel	prismatic_theta0 native mean	2
+<data>
+0	1.8500000000000001	0.41212804707309902
+</data>
+</table>
+<table>
+Fig05bT15	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	prismatictheta0generating[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	prismatic_theta0 generating
+WindowLabel	prismatic_theta0 generating	2
+<data>
+0	2	0.5
+</data>
+</table>
+<table>
+Fig05cT1	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	pyramidaltau0stressinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	pyramidal_tau0 stress interval
+WindowLabel	pyramidal_tau0 stress interval	2
+<data>
+0	0.14999999999999999	0.15725650873691102
+1	0.14999999999999999	0.74992738892953881
+</data>
+</table>
+<table>
+Fig05cT2	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	pyramidaltau0stressmean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	pyramidal_tau0 stress mean
+WindowLabel	pyramidal_tau0 stress mean	2
+<data>
+0	0.14999999999999999	0.44028929672732992
+</data>
+</table>
+<table>
+Fig05cT3	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	pyramidaltau0nativeinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	pyramidal_tau0 native interval
+WindowLabel	pyramidal_tau0 native interval	2
+<data>
+0	-0.14999999999999999	0.14789046710456083
+1	-0.14999999999999999	0.74727268373444355
+</data>
+</table>
+<table>
+Fig05cT4	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	pyramidaltau0nativemean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	pyramidal_tau0 native mean
+WindowLabel	pyramidal_tau0 native mean	2
+<data>
+0	-0.14999999999999999	0.42597086409388718
+</data>
+</table>
+<table>
+Fig05cT5	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	pyramidaltau0generating[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	pyramidal_tau0 generating
+WindowLabel	pyramidal_tau0 generating	2
+<data>
+0	0	0.5
+</data>
+</table>
+<table>
+Fig05cT6	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	pyramidaltau1stressinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	pyramidal_tau1 stress interval
+WindowLabel	pyramidal_tau1 stress interval	2
+<data>
+0	1.1499999999999999	0.20567251797580574
+1	1.1499999999999999	0.94533361975986663
+</data>
+</table>
+<table>
+Fig05cT7	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	pyramidaltau1stressmean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	pyramidal_tau1 stress mean
+WindowLabel	pyramidal_tau1 stress mean	2
+<data>
+0	1.1499999999999999	0.54245070495198333
+</data>
+</table>
+<table>
+Fig05cT8	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	pyramidaltau1nativeinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	pyramidal_tau1 native interval
+WindowLabel	pyramidal_tau1 native interval	2
+<data>
+0	0.84999999999999998	0.20573047562179003
+1	0.84999999999999998	0.94648706662813775
+</data>
+</table>
+<table>
+Fig05cT9	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	pyramidaltau1nativemean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	pyramidal_tau1 native mean
+WindowLabel	pyramidal_tau1 native mean	2
+<data>
+0	0.84999999999999998	0.54590225044527252
+</data>
+</table>
+<table>
+Fig05cT10	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	pyramidaltau1generating[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	pyramidal_tau1 generating
+WindowLabel	pyramidal_tau1 generating	2
+<data>
+0	1	0.5
+</data>
+</table>
+<table>
+Fig05cT11	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	pyramidaltheta0stressinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	pyramidal_theta0 stress interval
+WindowLabel	pyramidal_theta0 stress interval	2
+<data>
+0	2.1499999999999999	0.067358955940522713
+1	2.1499999999999999	0.96964412832040048
+</data>
+</table>
+<table>
+Fig05cT12	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	pyramidaltheta0stressmean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	pyramidal_theta0 stress mean
+WindowLabel	pyramidal_theta0 stress mean	2
+<data>
+0	2.1499999999999999	0.51960620656129664
+</data>
+</table>
+<table>
+Fig05cT13	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	pyramidaltheta0nativeinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	pyramidal_theta0 native interval
+WindowLabel	pyramidal_theta0 native interval	2
+<data>
+0	1.8500000000000001	0.084798816682421924
+1	1.8500000000000001	0.96881535698149746
+</data>
+</table>
+<table>
+Fig05cT14	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	pyramidaltheta0nativemean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	pyramidal_theta0 native mean
+WindowLabel	pyramidal_theta0 native mean	2
+<data>
+0	1.8500000000000001	0.53921191974454397
+</data>
+</table>
+<table>
+Fig05cT15	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	pyramidaltheta0generating[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	pyramidal_theta0 generating
+WindowLabel	pyramidal_theta0 generating	2
+<data>
+0	2	0.5
+</data>
+</table>
+<table>
+Fig05dT1	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	twinningtau0stressinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	twinning_tau0 stress interval
+WindowLabel	twinning_tau0 stress interval	2
+<data>
+0	0.14999999999999999	0.41312220372741099
+1	0.14999999999999999	0.67611055224364192
+</data>
+</table>
+<table>
+Fig05dT2	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	twinningtau0stressmean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	twinning_tau0 stress mean
+WindowLabel	twinning_tau0 stress mean	2
+<data>
+0	0.14999999999999999	0.53836262232981169
+</data>
+</table>
+<table>
+Fig05dT3	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	twinningtau0nativeinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	twinning_tau0 native interval
+WindowLabel	twinning_tau0 native interval	2
+<data>
+0	-0.14999999999999999	0.39641516214404898
+1	-0.14999999999999999	0.6712997721440408
+</data>
+</table>
+<table>
+Fig05dT4	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	twinningtau0nativemean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	twinning_tau0 native mean
+WindowLabel	twinning_tau0 native mean	2
+<data>
+0	-0.14999999999999999	0.53210570695816073
+</data>
+</table>
+<table>
+Fig05dT5	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	twinningtau0generating[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	twinning_tau0 generating
+WindowLabel	twinning_tau0 generating	2
+<data>
+0	0	0.5
+</data>
+</table>
+<table>
+Fig05dT6	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	twinningtau1stressinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	twinning_tau1 stress interval
+WindowLabel	twinning_tau1 stress interval	2
+<data>
+0	1.1499999999999999	0.088729825145397984
+1	1.1499999999999999	0.94980609279955175
+</data>
+</table>
+<table>
+Fig05dT7	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	twinningtau1stressmean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	twinning_tau1 stress mean
+WindowLabel	twinning_tau1 stress mean	2
+<data>
+0	1.1499999999999999	0.47759671640876833
+</data>
+</table>
+<table>
+Fig05dT8	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	twinningtau1nativeinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	twinning_tau1 native interval
+WindowLabel	twinning_tau1 native interval	2
+<data>
+0	0.84999999999999998	0.11821059995604628
+1	0.84999999999999998	0.95390008077986865
+</data>
+</table>
+<table>
+Fig05dT9	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	twinningtau1nativemean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	twinning_tau1 native mean
+WindowLabel	twinning_tau1 native mean	2
+<data>
+0	0.84999999999999998	0.51811082916956297
+</data>
+</table>
+<table>
+Fig05dT10	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	twinningtau1generating[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	twinning_tau1 generating
+WindowLabel	twinning_tau1 generating	2
+<data>
+0	1	0.5
+</data>
+</table>
+<table>
+Fig05dT11	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	twinningtheta0stressinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	twinning_theta0 stress interval
+WindowLabel	twinning_theta0 stress interval	2
+<data>
+0	2.1499999999999999	0.092680857195901828
+1	2.1499999999999999	0.96847531405785481
+</data>
+</table>
+<table>
+Fig05dT12	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	twinningtheta0stressmean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	twinning_theta0 stress mean
+WindowLabel	twinning_theta0 stress mean	2
+<data>
+0	2.1499999999999999	0.54085809976062049
+</data>
+</table>
+<table>
+Fig05dT13	2	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	twinningtheta0nativeinterval[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	twinning_theta0 native interval
+WindowLabel	twinning_theta0 native interval	2
+<data>
+0	1.8500000000000001	0.10312060435129228
+1	1.8500000000000001	0.96838337748699432
+</data>
+</table>
+<table>
+Fig05dT14	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	twinningtheta0nativemean[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	twinning_theta0 native mean
+WindowLabel	twinning_theta0 native mean	2
+<data>
+0	1.8500000000000001	0.54719798200100889
+</data>
+</table>
+<table>
+Fig05dT15	1	2	2026/11/25
+geometry	0	0	480	250	hidden
+header	X[X]	twinningtheta0generating[Y]
+ColWidth	120	120
+<com>
+</com>
+ColType	0;0/16	0;0/16
+ReadOnlyColumn	0	0
+HiddenColumn	0	0
+Comments	Coordinate	twinning_theta0 generating
+WindowLabel	twinning_theta0 generating	2
+<data>
+0	2	0.5
+</data>
+</table>
+<multiLayer>
+Fig05a	1	1	2026/11/17 18:00
+geometry	0	0	542	541	
+WindowLabel	Fig05a	2
+Margins	0	0	0	0
+Spacing	0	0
+LayerCanvasSize	450	405
+Alignement	0	0
+<AlignPolicy>0</AlignPolicy>
+<CommonAxes>0</CommonAxes>
+<graph>
+ggeometry	0	0	540	498
+<PageGeometry>0	0	1	1</PageGeometry>
+PlotTitle	Basal	#000000	4228
+<Antialiasing>1</Antialiasing>
+<Autoscaling>0</Autoscaling>
+<ScaleFonts>0</ScaleFonts>
+<GridOnTop>0</GridOnTop>
+<MissingDataGap>1</MissingDataGap>
+Background	#ffffff	255
+Margin	4
+Border	0	#000000
+grid	0	0	0	0	#000000	0	0.5	#000000	2	0.4	#000000	0	0.5	#000000	2	0.4	0	0	2	0	0
+EnabledAxes	1	1	1	1	
+AxesTitles		Affine prior coordinate			
+AxesTitleColors	#000000	#000000	#000000	#000000	
+AxesTitleAlignment	5124	5124	5124	5124
+AxesTitleDistance	5	5	5	5
+InvertedTitle	0	0	0	0
+TitleFont	Times New Roman	16	75	0	0	0
+ScaleFont0	Times New Roman	15	50	0	0	0
+ScaleFont1	Times New Roman	15	50	0	0	0
+ScaleFont2	Times New Roman	15	50	0	0	0
+ScaleFont3	Times New Roman	15	50	0	0	0
+AxisFont0	Times New Roman	16	50	0	0	0
+AxisFont1	Times New Roman	16	50	0	0	0
+AxisFont2	Times New Roman	16	50	0	0	0
+AxisFont3	Times New Roman	16	50	0	0	0
+AxesColors	#242b32	#242b32	#242b32	#242b32
+AxesNumberColors	#000000	#000000	#000000	#000000
+AxesBaseline	0	0	0	0	
+CanvasBackground	#ffffff	255
+curve	Fig05aT1_X	Fig05aT1_basaltau0stressinterval	2	1	#ED410A	0	1.36	5	11	#ED410A	#ED410A	0	#ED410A	14	0.95	2	0	0	1	1
+curve	Fig05aT2_X	Fig05aT2_basaltau0stressmean	1	0	#ED410A	0	1.75	5	2	#ED410A	#ED410A	0	#ED410A	14	0.85	2	0	0	0	1
+curve	Fig05aT3_X	Fig05aT3_basaltau0nativeinterval	2	1	#0057F5	0	1.36	5	11	#0057F5	#0057F5	0	#0057F5	14	0.95	2	0	0	1	1
+curve	Fig05aT4_X	Fig05aT4_basaltau0nativemean	1	0	#0057F5	0	1.75	5	1	#0057F5	#0057F5	0	#0057F5	14	0.85	2	0	0	0	1
+curve	Fig05aT5_X	Fig05aT5_basaltau0generating	1	0	#162535	0	1.75	8	11	#162535	#162535	0	#162535	14	1.35	2	0	0	0	1
+curve	Fig05aT6_X	Fig05aT6_basaltau1stressinterval	2	1	#ED410A	0	1.36	5	11	#ED410A	#ED410A	0	#ED410A	14	0.95	2	0	0	1	1
+curve	Fig05aT7_X	Fig05aT7_basaltau1stressmean	1	0	#ED410A	0	1.75	5	2	#ED410A	#ED410A	0	#ED410A	14	0.85	2	0	0	0	1
+curve	Fig05aT8_X	Fig05aT8_basaltau1nativeinterval	2	1	#0057F5	0	1.36	5	11	#0057F5	#0057F5	0	#0057F5	14	0.95	2	0	0	1	1
+curve	Fig05aT9_X	Fig05aT9_basaltau1nativemean	1	0	#0057F5	0	1.75	5	1	#0057F5	#0057F5	0	#0057F5	14	0.85	2	0	0	0	1
+curve	Fig05aT10_X	Fig05aT10_basaltau1generating	1	0	#162535	0	1.75	8	11	#162535	#162535	0	#162535	14	1.35	2	0	0	0	1
+curve	Fig05aT11_X	Fig05aT11_basaltheta0stressinterval	2	1	#ED410A	0	1.36	5	11	#ED410A	#ED410A	0	#ED410A	14	0.95	2	0	0	1	1
+curve	Fig05aT12_X	Fig05aT12_basaltheta0stressmean	1	0	#ED410A	0	1.75	5	2	#ED410A	#ED410A	0	#ED410A	14	0.85	2	0	0	0	1
+curve	Fig05aT13_X	Fig05aT13_basaltheta0nativeinterval	2	1	#0057F5	0	1.36	5	11	#0057F5	#0057F5	0	#0057F5	14	0.95	2	0	0	1	1
+curve	Fig05aT14_X	Fig05aT14_basaltheta0nativemean	1	0	#0057F5	0	1.75	5	1	#0057F5	#0057F5	0	#0057F5	14	0.85	2	0	0	0	1
+curve	Fig05aT15_X	Fig05aT15_basaltheta0generating	1	0	#162535	0	1.75	8	11	#162535	#162535	0	#162535	14	1.35	2	0	0	0	1
+scale	0	-0.045	1.045	0.25	5	1	0	0
+scale	1	-0.045	1.045	0.25	5	1	0	0
+scale	2	-0.58	2.58	1.0	3	1	0	0
+scale	3	-0.58	2.58	1.0	3	1	0	0
+LabelsFormat	0	4	0	4	0	4	0	4
+AxisType	0	0	0	0	
+MajorTicks	1	0	1	0
+MinorTicks	1	0	1	0
+TicksLength	3	6
+DrawAxesBackbone	1	1	1	1	1
+AxesLineWidth	1
+LabelsRotation	0	0	0	0
+LabelsPrefix				
+LabelsSuffix				
+TickLabelsSpace	3	3	3	3
+ShowTicksPolicy	0	0	0	0
+EnabledTickLabels	1	0	1	0
+</graph>
+<LinkXAxes>0</LinkXAxes>
+<ScaleLayers>0</ScaleLayers>
+</multiLayer>
+
+<multiLayer>
+Fig05b	1	1	2026/11/17 18:00
+geometry	0	0	542	541	
+WindowLabel	Fig05b	2
+Margins	0	0	0	0
+Spacing	0	0
+LayerCanvasSize	450	405
+Alignement	0	0
+<AlignPolicy>0</AlignPolicy>
+<CommonAxes>0</CommonAxes>
+<graph>
+ggeometry	0	0	540	498
+<PageGeometry>0	0	1	1</PageGeometry>
+PlotTitle	Prismatic	#000000	4228
+<Antialiasing>1</Antialiasing>
+<Autoscaling>0</Autoscaling>
+<ScaleFonts>0</ScaleFonts>
+<GridOnTop>0</GridOnTop>
+<MissingDataGap>1</MissingDataGap>
+Background	#ffffff	255
+Margin	4
+Border	0	#000000
+grid	0	0	0	0	#000000	0	0.5	#000000	2	0.4	#000000	0	0.5	#000000	2	0.4	0	0	2	0	0
+EnabledAxes	1	1	1	1	
+AxesTitles		Affine prior coordinate			
+AxesTitleColors	#000000	#000000	#000000	#000000	
+AxesTitleAlignment	5124	5124	5124	5124
+AxesTitleDistance	5	5	5	5
+InvertedTitle	0	0	0	0
+TitleFont	Times New Roman	16	75	0	0	0
+ScaleFont0	Times New Roman	15	50	0	0	0
+ScaleFont1	Times New Roman	15	50	0	0	0
+ScaleFont2	Times New Roman	15	50	0	0	0
+ScaleFont3	Times New Roman	15	50	0	0	0
+AxisFont0	Times New Roman	16	50	0	0	0
+AxisFont1	Times New Roman	16	50	0	0	0
+AxisFont2	Times New Roman	16	50	0	0	0
+AxisFont3	Times New Roman	16	50	0	0	0
+AxesColors	#242b32	#242b32	#242b32	#242b32
+AxesNumberColors	#000000	#000000	#000000	#000000
+AxesBaseline	0	0	0	0	
+CanvasBackground	#ffffff	255
+curve	Fig05bT1_X	Fig05bT1_prismatictau0stressinterval	2	1	#ED410A	0	1.36	5	11	#ED410A	#ED410A	0	#ED410A	14	0.95	2	0	0	1	1
+curve	Fig05bT2_X	Fig05bT2_prismatictau0stressmean	1	0	#ED410A	0	1.75	5	2	#ED410A	#ED410A	0	#ED410A	14	0.85	2	0	0	0	1
+curve	Fig05bT3_X	Fig05bT3_prismatictau0nativeinterval	2	1	#0057F5	0	1.36	5	11	#0057F5	#0057F5	0	#0057F5	14	0.95	2	0	0	1	1
+curve	Fig05bT4_X	Fig05bT4_prismatictau0nativemean	1	0	#0057F5	0	1.75	5	1	#0057F5	#0057F5	0	#0057F5	14	0.85	2	0	0	0	1
+curve	Fig05bT5_X	Fig05bT5_prismatictau0generating	1	0	#162535	0	1.75	8	11	#162535	#162535	0	#162535	14	1.35	2	0	0	0	1
+curve	Fig05bT6_X	Fig05bT6_prismatictau1stressinterval	2	1	#ED410A	0	1.36	5	11	#ED410A	#ED410A	0	#ED410A	14	0.95	2	0	0	1	1
+curve	Fig05bT7_X	Fig05bT7_prismatictau1stressmean	1	0	#ED410A	0	1.75	5	2	#ED410A	#ED410A	0	#ED410A	14	0.85	2	0	0	0	1
+curve	Fig05bT8_X	Fig05bT8_prismatictau1nativeinterval	2	1	#0057F5	0	1.36	5	11	#0057F5	#0057F5	0	#0057F5	14	0.95	2	0	0	1	1
+curve	Fig05bT9_X	Fig05bT9_prismatictau1nativemean	1	0	#0057F5	0	1.75	5	1	#0057F5	#0057F5	0	#0057F5	14	0.85	2	0	0	0	1
+curve	Fig05bT10_X	Fig05bT10_prismatictau1generating	1	0	#162535	0	1.75	8	11	#162535	#162535	0	#162535	14	1.35	2	0	0	0	1
+curve	Fig05bT11_X	Fig05bT11_prismatictheta0stressinterval	2	1	#ED410A	0	1.36	5	11	#ED410A	#ED410A	0	#ED410A	14	0.95	2	0	0	1	1
+curve	Fig05bT12_X	Fig05bT12_prismatictheta0stressmean	1	0	#ED410A	0	1.75	5	2	#ED410A	#ED410A	0	#ED410A	14	0.85	2	0	0	0	1
+curve	Fig05bT13_X	Fig05bT13_prismatictheta0nativeinterval	2	1	#0057F5	0	1.36	5	11	#0057F5	#0057F5	0	#0057F5	14	0.95	2	0	0	1	1
+curve	Fig05bT14_X	Fig05bT14_prismatictheta0nativemean	1	0	#0057F5	0	1.75	5	1	#0057F5	#0057F5	0	#0057F5	14	0.85	2	0	0	0	1
+curve	Fig05bT15_X	Fig05bT15_prismatictheta0generating	1	0	#162535	0	1.75	8	11	#162535	#162535	0	#162535	14	1.35	2	0	0	0	1
+scale	0	-0.045	1.045	0.25	5	1	0	0
+scale	1	-0.045	1.045	0.25	5	1	0	0
+scale	2	-0.58	2.58	1.0	3	1	0	0
+scale	3	-0.58	2.58	1.0	3	1	0	0
+LabelsFormat	0	4	0	4	0	4	0	4
+AxisType	0	0	0	0	
+MajorTicks	1	0	1	0
+MinorTicks	1	0	1	0
+TicksLength	3	6
+DrawAxesBackbone	1	1	1	1	1
+AxesLineWidth	1
+LabelsRotation	0	0	0	0
+LabelsPrefix				
+LabelsSuffix				
+TickLabelsSpace	3	3	3	3
+ShowTicksPolicy	0	0	0	0
+EnabledTickLabels	1	0	1	0
+</graph>
+<LinkXAxes>0</LinkXAxes>
+<ScaleLayers>0</ScaleLayers>
+</multiLayer>
+
+<multiLayer>
+Fig05c	1	1	2026/11/17 18:00
+geometry	0	0	542	541	
+WindowLabel	Fig05c	2
+Margins	0	0	0	0
+Spacing	0	0
+LayerCanvasSize	450	405
+Alignement	0	0
+<AlignPolicy>0</AlignPolicy>
+<CommonAxes>0</CommonAxes>
+<graph>
+ggeometry	0	0	540	498
+<PageGeometry>0	0	1	1</PageGeometry>
+PlotTitle	Pyramidal	#000000	4228
+<Antialiasing>1</Antialiasing>
+<Autoscaling>0</Autoscaling>
+<ScaleFonts>0</ScaleFonts>
+<GridOnTop>0</GridOnTop>
+<MissingDataGap>1</MissingDataGap>
+Background	#ffffff	255
+Margin	4
+Border	0	#000000
+grid	0	0	0	0	#000000	0	0.5	#000000	2	0.4	#000000	0	0.5	#000000	2	0.4	0	0	2	0	0
+EnabledAxes	1	1	1	1	
+AxesTitles		Affine prior coordinate			
+AxesTitleColors	#000000	#000000	#000000	#000000	
+AxesTitleAlignment	5124	5124	5124	5124
+AxesTitleDistance	5	5	5	5
+InvertedTitle	0	0	0	0
+TitleFont	Times New Roman	16	75	0	0	0
+ScaleFont0	Times New Roman	15	50	0	0	0
+ScaleFont1	Times New Roman	15	50	0	0	0
+ScaleFont2	Times New Roman	15	50	0	0	0
+ScaleFont3	Times New Roman	15	50	0	0	0
+AxisFont0	Times New Roman	16	50	0	0	0
+AxisFont1	Times New Roman	16	50	0	0	0
+AxisFont2	Times New Roman	16	50	0	0	0
+AxisFont3	Times New Roman	16	50	0	0	0
+AxesColors	#242b32	#242b32	#242b32	#242b32
+AxesNumberColors	#000000	#000000	#000000	#000000
+AxesBaseline	0	0	0	0	
+CanvasBackground	#ffffff	255
+curve	Fig05cT1_X	Fig05cT1_pyramidaltau0stressinterval	2	1	#ED410A	0	1.36	5	11	#ED410A	#ED410A	0	#ED410A	14	0.95	2	0	0	1	1
+curve	Fig05cT2_X	Fig05cT2_pyramidaltau0stressmean	1	0	#ED410A	0	1.75	5	2	#ED410A	#ED410A	0	#ED410A	14	0.85	2	0	0	0	1
+curve	Fig05cT3_X	Fig05cT3_pyramidaltau0nativeinterval	2	1	#0057F5	0	1.36	5	11	#0057F5	#0057F5	0	#0057F5	14	0.95	2	0	0	1	1
+curve	Fig05cT4_X	Fig05cT4_pyramidaltau0nativemean	1	0	#0057F5	0	1.75	5	1	#0057F5	#0057F5	0	#0057F5	14	0.85	2	0	0	0	1
+curve	Fig05cT5_X	Fig05cT5_pyramidaltau0generating	1	0	#162535	0	1.75	8	11	#162535	#162535	0	#162535	14	1.35	2	0	0	0	1
+curve	Fig05cT6_X	Fig05cT6_pyramidaltau1stressinterval	2	1	#ED410A	0	1.36	5	11	#ED410A	#ED410A	0	#ED410A	14	0.95	2	0	0	1	1
+curve	Fig05cT7_X	Fig05cT7_pyramidaltau1stressmean	1	0	#ED410A	0	1.75	5	2	#ED410A	#ED410A	0	#ED410A	14	0.85	2	0	0	0	1
+curve	Fig05cT8_X	Fig05cT8_pyramidaltau1nativeinterval	2	1	#0057F5	0	1.36	5	11	#0057F5	#0057F5	0	#0057F5	14	0.95	2	0	0	1	1
+curve	Fig05cT9_X	Fig05cT9_pyramidaltau1nativemean	1	0	#0057F5	0	1.75	5	1	#0057F5	#0057F5	0	#0057F5	14	0.85	2	0	0	0	1
+curve	Fig05cT10_X	Fig05cT10_pyramidaltau1generating	1	0	#162535	0	1.75	8	11	#162535	#162535	0	#162535	14	1.35	2	0	0	0	1
+curve	Fig05cT11_X	Fig05cT11_pyramidaltheta0stressinterval	2	1	#ED410A	0	1.36	5	11	#ED410A	#ED410A	0	#ED410A	14	0.95	2	0	0	1	1
+curve	Fig05cT12_X	Fig05cT12_pyramidaltheta0stressmean	1	0	#ED410A	0	1.75	5	2	#ED410A	#ED410A	0	#ED410A	14	0.85	2	0	0	0	1
+curve	Fig05cT13_X	Fig05cT13_pyramidaltheta0nativeinterval	2	1	#0057F5	0	1.36	5	11	#0057F5	#0057F5	0	#0057F5	14	0.95	2	0	0	1	1
+curve	Fig05cT14_X	Fig05cT14_pyramidaltheta0nativemean	1	0	#0057F5	0	1.75	5	1	#0057F5	#0057F5	0	#0057F5	14	0.85	2	0	0	0	1
+curve	Fig05cT15_X	Fig05cT15_pyramidaltheta0generating	1	0	#162535	0	1.75	8	11	#162535	#162535	0	#162535	14	1.35	2	0	0	0	1
+scale	0	-0.045	1.045	0.25	5	1	0	0
+scale	1	-0.045	1.045	0.25	5	1	0	0
+scale	2	-0.58	2.58	1.0	3	1	0	0
+scale	3	-0.58	2.58	1.0	3	1	0	0
+LabelsFormat	0	4	0	4	0	4	0	4
+AxisType	0	0	0	0	
+MajorTicks	1	0	1	0
+MinorTicks	1	0	1	0
+TicksLength	3	6
+DrawAxesBackbone	1	1	1	1	1
+AxesLineWidth	1
+LabelsRotation	0	0	0	0
+LabelsPrefix				
+LabelsSuffix				
+TickLabelsSpace	3	3	3	3
+ShowTicksPolicy	0	0	0	0
+EnabledTickLabels	1	0	1	0
+</graph>
+<LinkXAxes>0</LinkXAxes>
+<ScaleLayers>0</ScaleLayers>
+</multiLayer>
+
+<multiLayer>
+Fig05d	1	1	2026/11/17 18:00
+geometry	0	0	542	541	
+WindowLabel	Fig05d	2
+Margins	0	0	0	0
+Spacing	0	0
+LayerCanvasSize	450	405
+Alignement	0	0
+<AlignPolicy>0</AlignPolicy>
+<CommonAxes>0</CommonAxes>
+<graph>
+ggeometry	0	0	540	498
+<PageGeometry>0	0	1	1</PageGeometry>
+PlotTitle	Extension twin	#000000	4228
+<Antialiasing>1</Antialiasing>
+<Autoscaling>0</Autoscaling>
+<ScaleFonts>0</ScaleFonts>
+<GridOnTop>0</GridOnTop>
+<MissingDataGap>1</MissingDataGap>
+Background	#ffffff	255
+Margin	4
+Border	0	#000000
+grid	0	0	0	0	#000000	0	0.5	#000000	2	0.4	#000000	0	0.5	#000000	2	0.4	0	0	2	0	0
+EnabledAxes	1	1	1	1	
+AxesTitles		Affine prior coordinate			
+AxesTitleColors	#000000	#000000	#000000	#000000	
+AxesTitleAlignment	5124	5124	5124	5124
+AxesTitleDistance	5	5	5	5
+InvertedTitle	0	0	0	0
+TitleFont	Times New Roman	16	75	0	0	0
+ScaleFont0	Times New Roman	15	50	0	0	0
+ScaleFont1	Times New Roman	15	50	0	0	0
+ScaleFont2	Times New Roman	15	50	0	0	0
+ScaleFont3	Times New Roman	15	50	0	0	0
+AxisFont0	Times New Roman	16	50	0	0	0
+AxisFont1	Times New Roman	16	50	0	0	0
+AxisFont2	Times New Roman	16	50	0	0	0
+AxisFont3	Times New Roman	16	50	0	0	0
+AxesColors	#242b32	#242b32	#242b32	#242b32
+AxesNumberColors	#000000	#000000	#000000	#000000
+AxesBaseline	0	0	0	0	
+CanvasBackground	#ffffff	255
+curve	Fig05dT1_X	Fig05dT1_twinningtau0stressinterval	2	1	#ED410A	0	1.36	5	11	#ED410A	#ED410A	0	#ED410A	14	0.95	2	0	0	1	1
+curve	Fig05dT2_X	Fig05dT2_twinningtau0stressmean	1	0	#ED410A	0	1.75	5	2	#ED410A	#ED410A	0	#ED410A	14	0.85	2	0	0	0	1
+curve	Fig05dT3_X	Fig05dT3_twinningtau0nativeinterval	2	1	#0057F5	0	1.36	5	11	#0057F5	#0057F5	0	#0057F5	14	0.95	2	0	0	1	1
+curve	Fig05dT4_X	Fig05dT4_twinningtau0nativemean	1	0	#0057F5	0	1.75	5	1	#0057F5	#0057F5	0	#0057F5	14	0.85	2	0	0	0	1
+curve	Fig05dT5_X	Fig05dT5_twinningtau0generating	1	0	#162535	0	1.75	8	11	#162535	#162535	0	#162535	14	1.35	2	0	0	0	1
+curve	Fig05dT6_X	Fig05dT6_twinningtau1stressinterval	2	1	#ED410A	0	1.36	5	11	#ED410A	#ED410A	0	#ED410A	14	0.95	2	0	0	1	1
+curve	Fig05dT7_X	Fig05dT7_twinningtau1stressmean	1	0	#ED410A	0	1.75	5	2	#ED410A	#ED410A	0	#ED410A	14	0.85	2	0	0	0	1
+curve	Fig05dT8_X	Fig05dT8_twinningtau1nativeinterval	2	1	#0057F5	0	1.36	5	11	#0057F5	#0057F5	0	#0057F5	14	0.95	2	0	0	1	1
+curve	Fig05dT9_X	Fig05dT9_twinningtau1nativemean	1	0	#0057F5	0	1.75	5	1	#0057F5	#0057F5	0	#0057F5	14	0.85	2	0	0	0	1
+curve	Fig05dT10_X	Fig05dT10_twinningtau1generating	1	0	#162535	0	1.75	8	11	#162535	#162535	0	#162535	14	1.35	2	0	0	0	1
+curve	Fig05dT11_X	Fig05dT11_twinningtheta0stressinterval	2	1	#ED410A	0	1.36	5	11	#ED410A	#ED410A	0	#ED410A	14	0.95	2	0	0	1	1
+curve	Fig05dT12_X	Fig05dT12_twinningtheta0stressmean	1	0	#ED410A	0	1.75	5	2	#ED410A	#ED410A	0	#ED410A	14	0.85	2	0	0	0	1
+curve	Fig05dT13_X	Fig05dT13_twinningtheta0nativeinterval	2	1	#0057F5	0	1.36	5	11	#0057F5	#0057F5	0	#0057F5	14	0.95	2	0	0	1	1
+curve	Fig05dT14_X	Fig05dT14_twinningtheta0nativemean	1	0	#0057F5	0	1.75	5	1	#0057F5	#0057F5	0	#0057F5	14	0.85	2	0	0	0	1
+curve	Fig05dT15_X	Fig05dT15_twinningtheta0generating	1	0	#162535	0	1.75	8	11	#162535	#162535	0	#162535	14	1.35	2	0	0	0	1
+scale	0	-0.045	1.045	0.25	5	1	0	0
+scale	1	-0.045	1.045	0.25	5	1	0	0
+scale	2	-0.58	2.58	1.0	3	1	0	0
+scale	3	-0.58	2.58	1.0	3	1	0	0
+LabelsFormat	0	4	0	4	0	4	0	4
+AxisType	0	0	0	0	
+MajorTicks	1	0	1	0
+MinorTicks	1	0	1	0
+TicksLength	3	6
+DrawAxesBackbone	1	1	1	1	1
+AxesLineWidth	1
+LabelsRotation	0	0	0	0
+LabelsPrefix				
+LabelsSuffix				
+TickLabelsSpace	3	3	3	3
+ShowTicksPolicy	0	0	0	0
+EnabledTickLabels	1	0	1	0
+</graph>
+<LinkXAxes>0</LinkXAxes>
+<ScaleLayers>0</ScaleLayers>
+</multiLayer>
+
+<open>1</open>
+<log>
+</log>
