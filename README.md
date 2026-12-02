@@ -57,8 +57,6 @@ python -B verification/replay_hcp_exploration_rank.py "$PRODUCTION" > results/hc
 
 The chain-table audit recomputes diagnostics from checkpoints and the reported cost ratios from the archived CPU totals. Reconstructing the entire startup total from individual requests additionally requires historical logs, including `warmup_conditional_17_da_requests.json.gz`, which are absent from the retained archive. The optional `--section cost` audit requires those logs. Running on a new machine measures new CPU times.
 
-The two-dimensional HCP grid control in Section 3.1 is an outstanding provenance gap. Its grid, chain visits and transition matrix could not be located in the local study records. The reported total variation distances (0.782 and 0.040) and stationarity residual for that grid therefore remain unverified. The separate four-state asymmetric proposal check exercises the acceptance kernel on a different target. The [study guide](code/study/README.md) also identifies the available FCC grid records and the independent posterior reconstruction.
-
 ## Source and numerical provenance
 
 The baseline VPSC8 source matches the [Los Alamos National Laboratory upstream revision](https://github.com/lanl/VPSC_code/tree/99ad39b8a869b600bd100238dbb88ae9ec8261cf). Each solver copy retains its license and notices. The Python backend and its VPSC input templates retain their respective notices. The original cached calculations identify several source modules by their complete file contents. Those modules retain the bytes used in the study. The filenames containing dates or numerical variants identify the exact data realisations, proposal distributions and solver settings referenced by the drivers.
